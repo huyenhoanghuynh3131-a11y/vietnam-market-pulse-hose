@@ -1,0 +1,948 @@
+﻿symbol,exchange,stock_name,stock_en_name,icb_code,icb_name,cw_underlying,listed_share,is_common_stock,is_core_30,data_source,updated_at_vn
+ACB,HOSE,Ngân hàng Thương mại Cổ phần Á Châu,Asia Commercial Joint Stock Bank,8355,Ngân hàng,,5804421957.0,1,1,ssi,2026-11-27T15:07:34+07:00
+BCM,HOSE,Tập đoàn Đầu tư và Phát triển Công nghiệp Becamex - CTCP,Becamex Investment And Industrial Development Group,8633,Bất động sản,,1035000000.0,1,1,ssi,2026-11-27T15:07:34+07:00
+BID,HOSE,Ngân hàng Thương mại Cổ phần Đầu tư và Phát triển Việt Nam,Joint Stock Commercial Bank for Investment and Development of Vietnam,8355,Ngân hàng,,7778229473.0,1,1,ssi,2026-11-27T15:07:34+07:00
+BVH,HOSE,Tập đoàn Bảo Việt,Bao Viet Holdings,8575,Bảo hiểm nhân thọ,,742322764.0,1,1,ssi,2026-11-27T15:07:34+07:00
+CTG,HOSE,Ngân hàng Thương mại Cổ phần Công thương Việt Nam,Vietnam Joint Stock Commercial Bank For Industry and Trade,8355,Ngân hàng,,7766944637.0,1,1,ssi,2026-11-27T15:07:34+07:00
+FPT,HOSE,Công ty Cổ phần FPT,FPT Corporation,9537,Phần mềm,,1885727648.0,1,1,ssi,2026-11-27T15:07:34+07:00
+GAS,HOSE,Tổng Công ty Khí Việt Nam - Công ty Cổ phần,PetroVietnam Gas Joint Stock Corporation,7573,Phân phối xăng dầu & khí đốt,,2412949756.0,1,1,ssi,2026-11-27T15:07:34+07:00
+GVR,HOSE,Tập đoàn Công nghiệp Cao su Việt Nam - Công ty Cổ phần,Viet Nam Rubber Group - Joint Stock Company,1353,"Nhựa, cao su & sợi",,4000000000.0,1,1,ssi,2026-11-27T15:07:34+07:00
+HDB,HOSE,Ngân hàng Thương mại Cổ phần Phát Triển Thành phố Hồ Chí Minh,Ho Chi Minh City Development Joint Stock Commercial Bank,8355,Ngân hàng,,6506859219.0,1,1,ssi,2026-11-27T15:07:34+07:00
+HPG,HOSE,Công ty Cổ phần Tập đoàn Hòa Phát,Hoa Phat Group Joint Stock Company,1757,Thép và sản phẩm thép,,8442964520.0,1,1,ssi,2026-11-27T15:07:34+07:00
+LPB,HOSE,Ngân hàng Thương mại Cổ phần Lộc Phát Việt Nam,Fortune Vietnam Joint Stock Commercial Bank,8355,Ngân hàng,,2987282100.0,1,1,ssi,2026-11-27T15:07:34+07:00
+MBB,HOSE,Ngân hàng Thương mại Cổ phần Quân đội,Military Commercial Joint Stock Bank,8355,Ngân hàng,,9263249895.0,1,1,ssi,2026-11-27T15:07:34+07:00
+MSN,HOSE,Công ty Cổ phần Tập đoàn Masan,Masan Group Corporation,3577,Thực phẩm,,1460374611.0,1,1,ssi,2026-11-27T15:07:34+07:00
+MWG,HOSE,Công ty Cổ phần Đầu tư Thế Giới Di Động,Mobile World Investment Corporation,5379,Phân phối hàng chuyên dụng,,1477035294.0,1,1,ssi,2026-11-27T15:07:34+07:00
+PLX,HOSE,Tập đoàn Xăng dầu Việt Nam,Vietnam National Petroleum Group,0533,Sản xuất và Khai thác dầu khí,,1293878081.0,1,1,ssi,2026-11-27T15:07:34+07:00
+SAB,HOSE,Tổng Công ty Cổ phần Bia - Rượu - Nước Giải khát Sài Gòn,Saigon Beer - Alcohol - Beverage Corporation,3533,Sản xuất bia,,1282562372.0,1,1,ssi,2026-11-27T15:07:34+07:00
+SHB,HOSE,Ngân hàng Thương mại Cổ phần Sài Gòn – Hà Nội,Saigon - Hanoi Commercial Joint Stock Bank,8355,Ngân hàng,,4794200024.0,1,1,ssi,2026-11-27T15:07:34+07:00
+SSB,HOSE,Ngân hàng Thương mại Cổ phần Đông Nam Á,Southeast Asia Commercial Joint Stock Bank,8355,Ngân hàng,,3428800000.0,1,1,ssi,2026-11-27T15:07:34+07:00
+SSI,HOSE,Công ty Cổ phần Chứng khoán SSI,SSI Securities Corporation,8777,Môi giới chứng khoán,,3003293801.0,1,1,ssi,2026-11-27T15:07:34+07:00
+STB,HOSE,Ngân hàng Thương mại Cổ phần Sài Gòn Tài Lộc,Saigon Treasure Commercial Joint Stock Bank,8355,Ngân hàng,,1885215716.0,1,1,ssi,2026-11-27T15:07:34+07:00
+TCB,HOSE,Ngân hàng Thương mại Cổ phần Kỹ thương Việt Nam,Vietnam Technological And Commercial Joint Stock Bank,8355,Ngân hàng,,7086240414.0,1,1,ssi,2026-11-27T15:07:34+07:00
+TPB,HOSE,Ngân hàng Thương mại Cổ phần Tiên Phong,Tien Phong Commercial Joint Stock Bank,8355,Ngân hàng,,3190134896.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VCB,HOSE,Ngân hàng Thương mại Cổ phần Ngoại thương Việt Nam,Joint Stock Commercial Bank For Foreign Trade Of Vietnam,8355,Ngân hàng,,8355675094.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VHM,HOSE,Công ty Cổ phần Vinhomes,Vinhomes Joint Stock Company,8633,Bất động sản,,8214824008.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VIB,HOSE,Ngân hàng Thương mại Cổ phần Quốc tế Việt Nam,Viet Nam International Commercial Joint Stock Bank,8355,Ngân hàng,,3735386252.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VIC,HOSE,Tập đoàn Vingroup - Công ty CP,VinGroup Joint Stock Company,8633,Bất động sản,,7762186429.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VJC,HOSE,Công ty Cổ phần Hàng không Vietjet,VietJet Aviation Joint Stock Company,5751,Dịch vụ hàng không,,769092961.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VNM,HOSE,Công ty Cổ phần Sữa Việt Nam,Vietnam Dairy Products Joint Stock Company,3577,Thực phẩm,,2089955445.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VPB,HOSE,Ngân hàng Thương mại Cổ phần Việt Nam Thịnh Vượng,Vietnam Prosperity Joint Stock Commercial Bank,8355,Ngân hàng,,10000000000.0,1,1,ssi,2026-11-27T15:07:34+07:00
+VRE,HOSE,Công ty Cổ phần Vincom Retail,Vincom Retail Joint Stock Company,8633,Bất động sản,,2328818410.0,1,1,ssi,2026-11-27T15:07:34+07:00
+AAA,HOSE,Công ty Cổ phần Nhựa An Phát Xanh,An Phat Bioplastics Joint Stock Company,1353,"Nhựa, cao su & sợi",,393742730.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AAM,HOSE,Công ty Cổ Phần Thủy Sản MeKong,Mekong Fisheries Joint Stock Company,3573,Nuôi trồng nông & hải sản,,12346411.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AAN,HOSE,Công ty Cổ phần Lương thực A An,A An Food Joint Stock Company,3573,Nuôi trồng nông & hải sản,,91649951.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AAT,HOSE,Công ty Cổ phần Tập đoàn Tiên Sơn Thanh Hóa,Tien Son Thanh Hoa Group Joint Stock Company,3763,Hàng May mặc,,70819103.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ABR,HOSE,Công ty Cổ phần Đầu tư Nhãn Hiệu Việt,Viet Brand Invest Joint Stock Company,2791,Tư vấn & Hỗ trợ KD,,20000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ABS,HOSE,Công ty Cổ phần Dịch vụ Nông nghiệp Bình Thuận,BinhThuan Agriculture Services Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,80000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ABT,HOSE,Công ty Cổ phần Xuất nhập khẩu Thủy sản Bến Tre,Bentre Aquaproduct Import And Export Joint Stock Company,3573,Nuôi trồng nông & hải sản,,14387207.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ACC,HOSE,Công ty Cổ phần Đầu tư và Xây dựng Bình Dương ACC,ACC Binh Duong Investment and Construction Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,104999993.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ACG,HOSE,Công ty Cổ phần Gỗ An Cường,An Cuong Wood - Working Joint Stock Company,1733,Lâm sản và Chế biến gỗ,,150787946.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ACL,HOSE,Công ty Cổ phần Xuất nhập khẩu Thủy sản Cửu Long An Giang,CuuLong Fish Joint Stock Company,3573,Nuôi trồng nông & hải sản,,50159019.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ADG,HOSE,Công ty Cổ phần Clever Group,Clever Group Corporation,5555,Dịch vụ truyền thông,,21380521.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ADP,HOSE,Công ty Cổ phần Sơn Á Đông,A Dong Paint Stock Company,2353,Vật liệu xây dựng & Nội thất,,23039850.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ADS,HOSE,Công ty Cổ phần DAMSAN,Damsan Joint Stock Company,3763,Hàng May mặc,,76394727.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AFX,HOSE,Công ty Cổ phần Xuất Nhập khẩu Nông sản Thực phẩm An Giang,An Giang Agriculture and Foods Import - Export Joint Stock Company,5337,Phân phối thực phẩm,,35000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AGG,HOSE,Công ty Cổ phần Đầu tư và Phát triển Bất động sản An Gia,An Gia Real Estate Investment And Development Corporation,8633,Bất động sản,,181379982.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AGR,HOSE,Công ty Cổ phần Chứng khoán AGRIBANK,AgriBank Securities Corporation,8777,Môi giới chứng khoán,,242006793.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AMY,HOSE,Công ty Cổ phần Công nghiệp Á Mỹ,Asia-Us Industrial Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,160556811.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ANT,HOSE,Công ty Cổ phần Rau quả Thực phẩm An Giang,An Giang Fruit-Vegetables & Foodstuff Joint Stock Company,3577,Thực phẩm,,35289864.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ANV,HOSE,Công ty Cổ phần Nam Việt,Nam Viet Corporation,3573,Nuôi trồng nông & hải sản,,266667500.0,1,0,ssi,2026-11-27T15:07:34+07:00
+APG,HOSE,Công ty Cổ phần Chứng khoán APG,APG Securities Joint Stock Company,8777,Môi giới chứng khoán,,223621942.0,1,0,ssi,2026-11-27T15:07:34+07:00
+APH,HOSE,Công ty Cổ phần Tập đoàn An Phát Holdings,An Phat Holdings Joint Stock Company,2723,Containers & Đóng gói,,243884268.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ASG,HOSE,Công ty Cổ phần Tập đoàn ASG,ASG Corporation,2777,"Kho bãi, hậu cần và bảo dưỡng",,90784669.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ASM,HOSE,Công ty Cổ phần Tập đoàn Sao Mai,Sao Mai Group Corporation,3573,Nuôi trồng nông & hải sản,,407194183.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ASP,HOSE,Công ty Cổ phần Tập đoàn Dầu khí An Pha,An Pha Petrol Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,37339929.0,1,0,ssi,2026-11-27T15:07:34+07:00
+AST,HOSE,Công ty Cổ phần Dịch vụ Hàng không Taseco,Taseco Air Services Joint Stock Company,5379,Phân phối hàng chuyên dụng,,53999929.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ATP,HOSE,Công ty Cổ phần Thương mại và Dịch vụ An Thành,An Thanh Trade and Service Joint Stock Company,3573,Nuôi trồng nông & hải sản,,15000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BAF,HOSE,Công ty Cổ phần Nông nghiệp BAF Việt Nam,BAF Vietnam Agriculture Joint Stock Company,3573,Nuôi trồng nông & hải sản,,364824906.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BCE,HOSE,Công ty Cổ phần Xây dựng và Giao thông Bình Dương,Binh Duong Construction & Civil Engineering Joint Stock Company,2357,Xây dựng,,41999846.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BFC,HOSE,Công ty Cổ phần Phân bón Bình Điền,Binh Dien Fertilizer Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,57167993.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BHN,HOSE,Tổng Công ty Cổ phần Bia - Rượu - Nước giải khát Hà Nội,Hanoi Beer Alcohol and Beverage Joint Stock Corporation,3533,Sản xuất bia,,231800000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BIC,HOSE,Tổng Công ty Cổ phần Bảo hiểm Ngân hàng Đầu tư và Phát triển Việt Nam,BIDV Insurance Corporation,8536,Bảo hiểm phi nhân thọ,,202067057.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BKG,HOSE,Công ty Cổ phần Đầu tư BKG Việt Nam,BKG Vietnam Investment Joint Stock Company,3726,Thiết bị gia dụng,,71609020.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BMC,HOSE,Công ty Cổ phần Khoáng sản Bình Định,Binh Dinh Minerals Joint Stock Company,1775,Khai khoáng,,12392630.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BMI,HOSE,Tổng Công ty Cổ phần Bảo Minh,Bao Minh Insurance Corporation,8536,Bảo hiểm phi nhân thọ,,150547626.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BMJ,HOSE,Công ty Cổ phần Khoáng sản Miền Đông AHP,Easterns AHP Minerals Joint Stock Company,1775,Khai khoáng,,104999978.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BMP,HOSE,Công ty Cổ phần Nhựa Bình Minh,Binh Minh Plastics Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,81860938.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BRC,HOSE,Công ty Cổ phần Cao su Bến Thành,Ben Thanh Rubber Joint Stock Company,1353,"Nhựa, cao su & sợi",,12374997.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BSI,HOSE,Công ty Cổ phần Chứng khoán BIDV,BIDV Joint Stock Securities Company,8777,Môi giới chứng khoán,,269901549.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BSR,HOSE,Công ty Cổ phần - Tổng Công ty Lọc Hoá dầu Việt Nam,PetroVietnam Refining and Petrochemical Corporation,0533,Sản xuất và Khai thác dầu khí,,5007299686.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BTP,HOSE,Công ty Cổ phần Nhiệt điện Bà Rịa,Ba Ria Thermal Power Joint Stock Company,7535,Sản xuất & Phân phối Điện,,60485600.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BTT,HOSE,Công ty Cổ phần Thương mại - Dịch vụ Bến Thành,Ben Thanh Trading and Service Joint Stock Company,5373,Bán lẻ phức hợp,,13500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BVB,HOSE,Ngân hàng Thương mại Cổ phần Bản Việt,Viet Capital Commercial Joint Stock Bank,8355,Ngân hàng,,640820000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+BWE,HOSE,Công ty Cổ phần - Tổng công ty Nước - Môi trường Bình Dương,Binh Duong Water - Environment Corporation - Joint Stock Company,7577,Nước,,251347021.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CCC,HOSE,Công ty Cổ Phần Xây Dựng CDC,CDC Construction Joint Stock Company,2357,Xây dựng,,41054987.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CCI,HOSE,Công ty Cổ phần Đầu tư Phát triển Công nghiệp Thương mại Củ Chi,Cuchi Commercial and Industrial Developing Investment Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,23590900.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CCL,HOSE,Công ty Cổ phần Đầu tư và Phát triển Đô thị Dầu khí Cửu Long,Cuu Long Petro Urban Development And Investment Corporation,8633,Bất động sản,,65538283.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CDC,HOSE,Công ty Cổ phần Chương Dương,Chuong Duong Corporation,2357,Xây dựng,,105545322.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CHP,HOSE,Công ty Cổ phần Thủy điện Miền Trung,Central Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,157658076.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CIG,HOSE,Công ty Cổ phần COMA 18,COMA 18 Joint Stock Company,2357,Xây dựng,,51039947.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CII,HOSE,Công ty Cổ phần Đầu tư Hạ tầng Kỹ thuật Thành phố Hồ Chí Minh,Ho Chi Minh City Infrastructure Investment Joint Stock Company,2357,Xây dựng,,671985291.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CKG,HOSE,Công ty Cổ phần Tập đoàn CIC,CIC Group Joint Stock Company,8633,Bất động sản,,161807526.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CLC,HOSE,Công ty Cổ phần Cát Lợi,Cat Loi Joint Stock Company,3785,Thuốc lá,,26207583.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CLL,HOSE,Công ty Cổ phần Cảng Cát Lái,Cat Lai Port Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,34000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CLW,HOSE,Công ty Cổ phần Cấp nước Chợ Lớn,ChoLon Water Supply Joint Stock Company,7577,Nước,,13000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CMG,HOSE,Công ty Cổ phần Tập đoàn Công nghệ CMC,CMC Corporation,9533,Dịch vụ Máy tính,,232954608.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CMV,HOSE,Công ty Cổ phần Thương nghiệp Cà Mau,Ca Mau Trading Joint Stock Company,5373,Bán lẻ phức hợp,,18155868.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CMX,HOSE,Công ty Cổ phần CAMIMEX Group,CAMIMEX Group Joint Stock Company,3573,Nuôi trồng nông & hải sản,,101898990.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CNG,HOSE,Công ty Cổ phần CNG Việt Nam,Clean Natural Gas Vietnam Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,35099625.0,1,0,ssi,2026-11-27T15:07:34+07:00
+COM,HOSE,Công ty Cổ phần Vật tư - Xăng dầu,Materials - Petroleum Joint Stock Company,5379,Phân phối hàng chuyên dụng,,14120628.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CRC,HOSE,Công ty Cổ phần Create Capital Việt Nam,Create Capital Vietnam Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,106699924.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CRE,HOSE,Công ty Cổ phần Bất động sản Thế Kỷ,Century Land Joint Stock Company,8633,Bất động sản,,463678534.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CRV,HOSE,Công ty Cổ phần Tập đoàn Bất động sản CRV,CRV Real Estate Group Joint Stock Company,8633,Bất động sản,,687399875.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CSM,HOSE,Công ty Cổ phần Công nghiệp Cao su Miền Nam,The Southern Rubber Industry Joint Stock Company,3357,Lốp xe,,103626467.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CSV,HOSE,Công ty Cổ phần Hóa chất Cơ bản miền Nam,South Basic Chemicals Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,110499910.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CTD,HOSE,Công ty Cổ phần Xây dựng Coteccons,Coteccons Construction Joint Stock Company,2357,Xây dựng,,114026467.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CTF,HOSE,Công ty Cổ phần City Auto,City Auto Corporation,3353,Sản xuất ô tô,,95653859.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CTI,HOSE,Công ty Cổ phần Đầu tư Phát triển Cường Thuận IDICO,Cuong Thuan IDICO Development Investment Corporation,2357,Xây dựng,,69299861.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CTR,HOSE,Tổng Công ty Cổ phần Công trình Viettel,Viettel Construction Joint Stock Corporation,2357,Xây dựng,,128109533.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CTS,HOSE,Công ty Cổ phần Chứng khoán Vietinbank,Vietinbank Securities Joint Stock Company,8777,Môi giới chứng khoán,,272244939.0,1,0,ssi,2026-11-27T15:07:34+07:00
+CVT,HOSE,Công ty Cổ phần CMC,CMC Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,36690887.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DAH,HOSE,Công ty Cổ phần Tập đoàn Khách sạn Đông Á,Dong A Hotel Group Joint Stock Company,5753,Khách sạn,,84200000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DAT,HOSE,Công ty Cổ phần Đầu tư Du lịch và Phát triển Thủy sản,Travel Investment and Seafood Development Corporation,3573,Nuôi trồng nông & hải sản,,69228341.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DBC,HOSE,Công ty Cổ phần Tập đoàn Dabaco Việt Nam,DABACO Group,3573,Nuôi trồng nông & hải sản,,431046499.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DBD,HOSE,Công ty Cổ phần Dược - Trang thiết bị y tế Bình Định (BIDIPHAR),Binh Dinh Pharmaceutical and Medical Equipment Joint Stock Company,4577,Dược phẩm,,94529347.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DBT,HOSE,Công ty Cổ phần Dược phẩm Bến Tre,Bentre Pharmaceutical Joint-Stock Company,4577,Dược phẩm,,21967262.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DCL,HOSE,Công ty Cổ phần Dược phẩm Cửu Long,Cuu Long Pharmaceutical Joint Stock Corporation,4577,Dược phẩm,,73041030.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DCM,HOSE,Công ty Cổ phần - Tổng Công ty Phân bón Dầu Khí Cà Mau,PetroVietnam Ca Mau Fertilizer Corporation,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,529400000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DGC,HOSE,Công ty Cổ phần Tập đoàn Hóa chất Đức Giang,Ducgiang Chemicals Group Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,379779286.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DGW,HOSE,Công ty Cổ phần Thế Giới Số,Digiworld Corp.,5379,Phân phối hàng chuyên dụng,,223520169.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DHA,HOSE,Công ty Cổ phần Hóa An,Hoa An Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,15119946.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DHC,HOSE,Công ty Cổ phần Đông Hải Bến Tre,DongHai Joint Stock Company of Ben Tre,1737,Sản xuất giấy,,106249620.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DHG,HOSE,Công ty Cổ phần Dược Hậu Giang,DHG Pharmaceutical Joint Stock Company,4577,Dược phẩm,,130746071.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DHM,HOSE,Công ty Cổ phần Đầu tư và Thương mại DHM,DHM Investment and Trading Joint Stock Company,1775,Khai khoáng,,34535699.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DIG,HOSE,Tổng Công ty Cổ phần Đầu tư Phát triển Xây dựng,Development Investment Construction Joint Stock Corporation,8633,Bất động sản,,844192763.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DLG,HOSE,Công ty Cổ phần Tập đoàn Đức Long Gia Lai,Duc Long Gia Lai Group Joint Stock Company,2357,Xây dựng,,299309720.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DMC,HOSE,Công ty Cổ phần Xuất nhập khẩu Y tế DOMESCO,Domesco Medical Import - Export Joint Stock Corporation,4577,Dược phẩm,,34727465.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DMX,HOSE,Công ty Cổ phần Đầu tư Điện Máy Xanh,Dien May Xanh Investment Joint Stock Company,5373,Bán lẻ phức hợp,,1267722000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DPG,HOSE,Công ty Cổ phần Tập đoàn Đạt Phương,Dat Phuong Group Joint Stock Company,2357,Xây dựng,,118587096.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DPM,HOSE,Tổng Công ty Phân bón và Hóa chất Dầu khí - Công ty Cổ phần,Petrovietnam Fertilizer and Chemicals Corporation,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,679990761.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DPR,HOSE,Công ty Cổ phần Cao su Đồng Phú,Dong Phu Rubber Joint Stock Company,1353,"Nhựa, cao su & sợi",,86885932.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DQC,HOSE,Công ty Cổ phần Tập đoàn Điện Quang,Dien Quang Group Joint Stock Company,3726,Thiết bị gia dụng,,34359416.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DRC,HOSE,Công ty Cổ phần Cao su Đà Nẵng,DaNang Rubber Joint Stock Company,3357,Lốp xe,,154429283.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DRH,HOSE,Công ty Cổ phần DRH Holdings,DRH Holdings JSC,8633,Bất động sản,,124353866.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DRL,HOSE,Công ty Cổ phần Thủy điện - Điện lực 3,Hydro Power Joint Stock Company - Power No.3,7535,Sản xuất & Phân phối Điện,,9500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DSC,HOSE,Công ty Cổ phần Chứng khoán DSC,DSC Securities Corporation,8777,Môi giới chứng khoán,,278471711.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DSE,HOSE,Công ty Cổ phần Chứng khoán DNSE,DNSE Securities Joint Stock Company,8777,Môi giới chứng khoán,,428249806.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DSH,HOSE,Công ty Cổ phần Đông Sơn Holdings,Dong Son Holdings Joint Stock Company,2357,Xây dựng,,39199977.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DSN,HOSE,Công ty Cổ phần Công viên nước Đầm Sen,Dam Sen Water Park Corporation,5755,Dịch vụ giải trí,,12083009.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DTA,HOSE,Công ty Cổ phần Đệ Tam,De Tam Joint Stock Company,8633,Bất động sản,,19504499.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DTL,HOSE,Công ty Cổ phần Đại Thiên Lộc,Dai Thien Loc Corporation,1757,Thép và sản phẩm thép,,61435604.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DTT,HOSE,Công ty Cổ phần Kỹ nghệ Đô Thành,Do Thanh Technology Corporation,1353,"Nhựa, cao su & sợi",,8151820.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DVP,HOSE,Công ty Cổ phần Đầu tư và Phát triển Cảng Đình Vũ,Dinh Vu Port Investment & Development Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,40000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DVV,HOSE,Công ty Cổ phần DatViet VAC Group Holdings,DatViet Vac Group Holdings Corporation,5553,Giải trí & Truyền thông,,111418000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DXG,HOSE,Công ty Cổ phần Bluemarq Group,Bluemarq Group Joint Stock Company,8633,Bất động sản,,1269852451.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DXS,HOSE,Công ty Cổ phần Dịch vụ Bất động sản Đất Xanh,Dat Xanh Real Estate Services Joint Stock Company,8637,"Tư Vấn, Định giá, Môi giới Bất động sản",,579103124.0,1,0,ssi,2026-11-27T15:07:34+07:00
+DXV,HOSE,Công ty Cổ phần VICEM Vật liệu Xây dựng Đà Nẵng,Danang Building Material VICEM Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,9900000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ECO,HOSE,Công ty Cổ Phần Nhựa Sinh Thái Việt Nam,Viet Nam Eco Plastic Technology Joint Stock Company,1353,"Nhựa, cao su & sợi",,29999985.0,1,0,ssi,2026-11-27T15:07:34+07:00
+EIB,HOSE,Ngân hàng Thương mại Cổ phần Xuất nhập khẩu Việt Nam,Vietnam Export Import Commercial Joint Stock Bank,8355,Ngân hàng,,1868810607.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ELC,HOSE,Công ty Cổ phần Công nghệ - Viễn thông ELCOM,ELCOM Technology Communications Corporation,9578,Thiết bị viễn thông,,117789793.0,1,0,ssi,2026-11-27T15:07:34+07:00
+EVE,HOSE,Công ty Cổ phần Everpia,Everpia Joint Stock Company,3763,Hàng May mặc,,41979773.0,1,0,ssi,2026-11-27T15:07:34+07:00
+EVF,HOSE,Công ty Tài chính Tổng hợp Cổ phần Điện Lực,EVF General Finance Joint Stock Company,8773,Tài chính cá nhân,,760565802.0,1,0,ssi,2026-11-27T15:07:34+07:00
+EVG,HOSE,Công ty Cổ phần Tập đoàn Everland,Everland Group Joint Stock Company,2357,Xây dựng,,226011737.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FCM,HOSE,Công ty Cổ phần Bê tông Phan Vũ Hà Nam,Phan Vu Ha Nam Concrete Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,46226626.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FCN,HOSE,Công ty Cổ phần Tập đoàn FECON,FECON Corporation,2357,Xây dựng,,157439005.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FDC,HOSE,Công ty Cổ phần Ngoại thương và Phát triển Đầu tư Thành phố Hồ Chí Minh,Foreign Trade Development And Investment Corporation of Ho Chi Minh City,8633,Bất động sản,,38629988.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FIR,HOSE,Công ty Cổ phần Địa ốc First Real,First Real Joint Stock Company,8633,Bất động sản,,70669620.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FIT,HOSE,Công ty Cổ phần Tập đoàn F.I.T,F.I.T Group Joint Stock Company,4577,Dược phẩm,,339933034.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FMC,HOSE,Công ty Cổ phần Thực phẩm Sao Ta,Sao Ta Foods Joint Stock Company,3573,Nuôi trồng nông & hải sản,,65388889.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FRT,HOSE,Công ty Cổ phần Bán lẻ Kỹ thuật số FPT,FPT Digital Retail Joint Stock Company,5379,Phân phối hàng chuyên dụng,,178815054.0,1,0,ssi,2026-11-27T15:07:34+07:00
+FTS,HOSE,Công ty Cổ phần Chứng khoán FPT,FPT Securities Joint Stock Company,8777,Môi giới chứng khoán,,381145750.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GDA,HOSE,Công ty Cổ phần Tôn Đông Á,Ton Dong A Corporation,1757,Thép và sản phẩm thép,,149098851.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GDT,HOSE,Công ty Cổ phần Chế biến Gỗ Đức Thành,Duc Thanh Wood Processing Joint Stock Company,3726,Thiết bị gia dụng,,27391721.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GEE,HOSE,Công ty Cổ phần Công nghiệp Gelex,GELEX Industry Joint Stock Company,2737,Thiết bị điện,,640499211.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GEG,HOSE,Công ty Cổ phần Điện Gia Lai,Gia Lai Electricity Joint Stock Company,7535,Sản xuất & Phân phối Điện,,376220525.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GEL,HOSE,Công ty Cổ phần Hạ tầng GELEX,GELEX Infrastructure Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,890000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GEX,HOSE,Công ty Cổ phần Tập đoàn Gelex,Gelex Group Joint Stock Company,2737,Thiết bị điện,,1308471358.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GHC,HOSE,Công ty Cổ phần Thủy điện Gia Lai,Gia Lai Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,47662500.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GIL,HOSE,Công ty Cổ phần Sản xuất Kinh doanh Xuất nhập khẩu Bình Thạnh,Binh Thanh Import Export Production and Trade Joint Stock Company,3763,Hàng May mặc,,101600066.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GMD,HOSE,Công ty Cổ phần Tập đoàn Gemadept,Gemadept Group Corporation,2777,"Kho bãi, hậu cần và bảo dưỡng",,649337392.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GMH,HOSE,Công ty Cổ phần Minh Hưng Quảng Trị,Quang Tri Minh Hung Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,16500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GSP,HOSE,Công ty Cổ phần Vận tải Sản phẩm Khí Quốc tế,International Gas Product Shipping Joint Stock Company,2773,Vận tải Thủy,,74268420.0,1,0,ssi,2026-11-27T15:07:34+07:00
+GTA,HOSE,Công ty Cổ phần Chế biến Gỗ Thuận An,Thuan An Wood Processing Joint Stock Company,1733,Lâm sản và Chế biến gỗ,,10400000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HAG,HOSE,Công ty Cổ phần Hoàng Anh Gia Lai,Hoang Anh Gia Lai Joint Stock Company,3573,Nuôi trồng nông & hải sản,,1267467947.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HAH,HOSE,Công ty Cổ phần Vận tải và Xếp dỡ Hải An,Hai An Transport and Stevedoring Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,191840401.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HAP,HOSE,Công ty Cổ phần Tập Đoàn Hapaco,Hapaco Group Joint Stock Company,1737,Sản xuất giấy,,111097772.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HAR,HOSE,Công ty Cổ phần Đầu tư Thương mại Bất động sản An Dương Thảo Điền,An Duong Thao Dien Real Estate Trade Joint Stock Company,8633,Bất động sản,,101350100.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HAS,HOSE,Công ty Cổ phần Hacisco,Hacisco Joint Stock Company,2357,Xây dựng,,8000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HAX,HOSE,Công ty Cổ phần Dịch vụ Ô tô Hàng Xanh,Hang Xanh Motors Service Joint Stock Company,3353,Sản xuất ô tô,,107439681.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HCD,HOSE,Công ty Cổ phần Đầu tư Sản xuất và Thương mại HCD,HCD Investment Producing And Trading Joint Stock Company,1353,"Nhựa, cao su & sợi",,46197821.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HCM,HOSE,Công ty Cổ phần Chứng khoán Thành phố Hồ Chí Minh,Ho Chi Minh City Securities Corporation,8777,Môi giới chứng khoán,,1372786256.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HDC,HOSE,Công ty Cổ phần Phát triển Nhà Bà Rịa Vũng Tàu,Ba Ria - Vung Tau House Development Joint Stock Company,8633,Bất động sản,,229712443.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HDG,HOSE,Công ty Cổ phần Tập đoàn Hà Đô,Ha Do Joint Stock Company,7535,Sản xuất & Phân phối Điện,,406957333.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HHP,HOSE,Công ty Cổ phần HHP Global,HHP Global Joint Stock Company,1737,Sản xuất giấy,,92179685.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HHS,HOSE,Công ty Cổ phần Đầu tư Dịch vụ Hoàng Huy,Hoang Huy Investment Services Joint Stock Company,3353,Sản xuất ô tô,,431985968.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HHV,HOSE,Công ty Cổ phần Đầu tư Hạ tầng Giao thông Đèo Cả,Deo Ca Traffic Infrastructure Investment Joint Stock Company,2357,Xây dựng,,574511888.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HID,HOSE,Công ty Cổ phần Halcom Vietnam,Halcom Vietnam Joint Stock Company,2357,Xây dựng,,76765032.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HII,HOSE,Công ty Cổ phần An Tiến Industries,An Tien Industries Joint Stock Company,1353,"Nhựa, cao su & sợi",,73663016.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HIO,HOSE,Công ty Cổ Phần Helio Energy,Helio Energy Joint Stock Company,7535,Sản xuất & Phân phối Điện,,42000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HMC,HOSE,Công ty Cổ phần Kim khí Thành phố Hồ Chí Minh - VNSTEEL,VNSTEEL - HoChiMinh City Metal Corporation,1757,Thép và sản phẩm thép,,27299999.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HNA,HOSE,Công ty Cổ phần Thủy điện Hủa Na,Hua Na Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,235232210.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HPA,HOSE,Công ty Cổ phần Phát triển Nông nghiệp Hoà Phát,Hoa Phat Agriculture Development Joint Stock Company,3573,Nuôi trồng nông & hải sản,,285000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HPX,HOSE,Công ty Cổ phần Đầu tư Hải Phát,Hai Phat Investment Joint Stock Company,8633,Bất động sản,,304168581.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HQC,HOSE,Công ty Cổ phần Tư vấn - Thương mại - Dịch vụ Địa ốc Hoàng Quân,Hoang Quan Consulting Trading Service Real Estate Corporation,8633,Bất động sản,,626600000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HRC,HOSE,Công ty Cổ phần Cao su Hòa Bình,Hoa Binh Rubber Joint Stock Company,1353,"Nhựa, cao su & sợi",,30206622.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HSG,HOSE,Công ty Cổ phần Tập đoàn Hoa Sen,Hoa Sen Group,1757,Thép và sản phẩm thép,,807262704.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HSL,HOSE,Công ty Cổ phần Công nghệ Sinh học Helios,Helios Biotechnology Joint Stock Company,3577,Thực phẩm,,38567363.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HTG,HOSE,Tổng Công ty Cổ phần Dệt may Hòa Thọ,Hoa Tho Textile - Garment Joint Stock Corporation,3763,Hàng May mặc,,43202392.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HTI,HOSE,Công ty Cổ phần Đầu tư Phát triển Hạ tầng IDICO,IDICO Infrastructure Development Investment Joint Stock Company,2357,Xây dựng,,24949200.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HTL,HOSE,Công ty Cổ phần Kỹ thuật và Ô tô Trường Long,Truong Long Engineering and Auto Joint Stock Company,3353,Sản xuất ô tô,,12000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HTN,HOSE,Công ty Cổ phần Hưng Thịnh Incons,Hung Thinh Incons Joint Stock Company,8633,Bất động sản,,133674437.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HTV,HOSE,Công ty Cổ phần Logistics Vicem,Logistics Vicem Joint Stock Company,2773,Vận tải Thủy,,13104000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HUB,HOSE,Công ty Cổ phần Xây lắp Thừa Thiên Huế,Thua Thien Hue Construction Joint Stock Company,2357,Xây dựng,,31754597.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HVH,HOSE,Công ty Cổ phần Đầu tư và Công nghệ HVC,HVC Investment And Technology Joint Stock Company,2357,Xây dựng,,71742434.0,1,0,ssi,2026-11-27T15:07:34+07:00
+HVN,HOSE,Tổng Công ty Hàng không Việt Nam - CTCP,Vietnam Airlines JSC,5751,Dịch vụ hàng không,,3111498211.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ICT,HOSE,Công ty Cổ phần Viễn thông - Tin học Bưu điện,Joint Stock Company for Telecoms and Informatics,9537,Phần mềm,,32185000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+IDI,HOSE,Công ty Cổ phần Đầu tư và Phát triển Đa Quốc Gia I.D.I,I.D.I International Development and Investment Corporation,3573,Nuôi trồng nông & hải sản,,273172668.0,1,0,ssi,2026-11-27T15:07:34+07:00
+IJC,HOSE,Công ty Cổ phần Phát triển Hạ tầng Kỹ thuật,Becamex Infrastructure Development Joint Stock Company,8633,Bất động sản,,629580640.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ILB,HOSE,Công ty Cổ phần ICD Tân Cảng - Long Bình,ICD Tan Cang - Long Binh Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,38199492.0,1,0,ssi,2026-11-27T15:07:34+07:00
+IMP,HOSE,Công ty Cổ phần Dược phẩm Imexpharm,Imexpharm Corporation,4577,Dược phẩm,,154042762.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ITC,HOSE,Công ty Cổ phần Đầu tư - Kinh doanh nhà,Investment and Trading of Real Estate Joint stock Company,8633,Bất động sản,,102130213.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ITD,HOSE,Công ty Cổ phần Công nghệ ITD,ITD Technology Corporation,9537,Phần mềm,,30955240.0,1,0,ssi,2026-11-27T15:07:34+07:00
+JVC,HOSE,Công ty Cổ phần Đầu tư và Phát triển Y tế Việt Nhật,Japan Vietnam Medical Investment And Development Joint Stock Company,4535,Thiết bị y tế,,112500171.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KBC,HOSE,Tổng Công ty Phát triển Đô thị Kinh Bắc - CTCP,Kinh Bac City Development Holding Corporation,8633,Bất động sản,,941754759.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KDC,HOSE,Công ty Cổ phần Tập đoàn KIDO,KIDO Group Corporation,3577,Thực phẩm,,289806316.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KDH,HOSE,Công ty Cổ phần Đầu tư và Kinh doanh nhà Khang Điền,Khang Dien House Trading and Investment Joint Stock Company,8633,Bất động sản,,1245297704.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KHG,HOSE,Công ty Cổ phần Tập đoàn Khải Hoàn Land,Khai Hoan Land Group Joint Stock Company,8633,Bất động sản,,449435205.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KHP,HOSE,Công ty Cổ phần Điện lực Khánh Hòa,Khanh Hoa Power Joint Stock Company,7535,Sản xuất & Phân phối Điện,,62215739.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KLB,HOSE,Ngân hàng Thương mại Cổ phần Kiên Long,Kien Long Commercial Joint Stock Bank,8355,Ngân hàng,,752788337.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KMR,HOSE,Công ty Cổ phần Mirae,MIRAE Joint Stock Company,3763,Hàng May mặc,,56881443.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KOS,HOSE,Công ty Cổ phần KOSY,KOSY Joint Stock Company,8633,Bất động sản,,216481335.0,1,0,ssi,2026-11-27T15:07:34+07:00
+KSB,HOSE,Công ty Cổ phần Khoáng sản và Xây dựng Bình Dương,Binh Duong Mineral And Construction Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,114779103.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LAF,HOSE,Công ty Cổ phần Chế biến Hàng Xuất khẩu Long An,Long An Food Processing Export Joint Stock Company,3577,Thực phẩm,,15228019.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LBM,HOSE,Công ty Cổ phần Khoáng sản và Vật liệu xây dựng Lâm Đồng,Lam Dong Minerals And Building Materials Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,50000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LCG,HOSE,Công ty Cổ phần Lizen,Lizen Joint Stock Company,2357,Xây dựng,,208602467.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LDG,HOSE,Công ty Cổ phần Đầu tư LDG,LDG Investment Joint stock Company,8633,Bất động sản,,256972585.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LGC,HOSE,Công ty Cổ phần Đầu tư Cầu đường CII,CII Bridges and Roads Investment Joint Stock Company,2357,Xây dựng,,212130308.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LGL,HOSE,Công ty Cổ phần Đầu tư và Phát triển Đô thị Long Giang,Long Giang Investment and Urban Development Joint-stock Company,8633,Bất động sản,,51500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LHG,HOSE,Công ty Cổ phần Long Hậu,Long Hau Corporation,8633,Bất động sản,,50012010.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LIX,HOSE,Công ty Cổ phần LIX,LIX Joint Stock Company,3767,Hàng cá nhân,,64800000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LPS,HOSE,Công ty Cổ phần Chứng khoán LPS,LPS Securities Joint Stock Company,8777,Môi giới chứng khoán,,1408668000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+LSS,HOSE,Công ty Cổ phần Mía đường Lam Sơn,Lam Son Sugar Cane Joint Stock Corporation,3577,Thực phẩm,,90026592.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MCH,HOSE,Công ty Cổ phần Hàng Tiêu Dùng MaSan,Masan Consumer Corporation,3577,Thực phẩm,,1307404949.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MCM,HOSE,Công ty Cổ phần Giống bò sữa Mộc Châu,Mocchau Dairy Cattle Breeding Joint Stock Company,3577,Thực phẩm,,110000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MCP,HOSE,Công ty Cổ phần In và Bao bì Mỹ Châu,My Chau Printing And Packaging Corporation,2723,Containers & Đóng gói,,19886871.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MDG,HOSE,Công ty Cổ phần Miền Đông,Mien Dong Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,10889031.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MHC,HOSE,Công ty Cổ phần MHC,MHC Joint Stock Company,2779,Dịch vụ vận tải,,45648789.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MIG,HOSE,Tổng Công ty Cổ phần Bảo hiểm Quân đội,Military Insurance Corporation,8536,Bảo hiểm phi nhân thọ,,211503463.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MSB,HOSE,Ngân hàng Thương mại Cổ phần Hàng Hải Việt Nam,Vietnam Maritime Commercial Joint Stock Bank,8355,Ngân hàng,,3744000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MSH,HOSE,Công ty Cổ phần May Sông Hồng,Song Hong Garment Joint Stock Company,3763,Hàng May mặc,,112521020.0,1,0,ssi,2026-11-27T15:07:34+07:00
+MZG,HOSE,Công ty Cổ Phần Miza,Miza Corporation,1737,Sản xuất giấy,,128157063.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NAB,HOSE,Ngân hàng Thương mại Cổ phần Nam Á,Nam A Commercial Joint Stock Bank,8355,Ngân hàng,,2158822282.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NAF,HOSE,Công ty Cổ phần Nafoods Group,Nafoods Group Joint Stock Company,3537,Đồ uống & giải khát,,61182054.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NAV,HOSE,Công ty Cổ phần Nam Việt,Nam Viet Joint - Stock Company,2353,Vật liệu xây dựng & Nội thất,,8000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NBB,HOSE,Công ty Cổ phần Đầu tư Năm Bảy Bảy,577 Investment Corporation,8633,Bất động sản,,100475656.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NCT,HOSE,Công ty Cổ phần Dịch vụ Hàng hóa Nội Bài,Noibai Cargo Terminal Services Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,26166940.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NHA,HOSE,Tổng Công ty Đầu tư Phát triển Nhà và Đô thị Nam Hà Nội,Ha Noi South Housing and Urban Development Corporation,2357,Xây dựng,,71266847.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NHH,HOSE,Công ty Cổ phần Nhựa Hà Nội,HaNoi Plastics Joint Stock Company,1353,"Nhựa, cao su & sợi",,112964000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NHT,HOSE,Công ty Cổ phần Sản xuất và Thương mại Nam Hoa,Nam Hoa Trading & Production Corporation,3747,Đồ chơi,,24028169.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NKG,HOSE,Công ty Cổ phần Thép Nam Kim,Nam Kim Steel Joint Stock Company,1757,Thép và sản phẩm thép,,492323961.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NLG,HOSE,Công ty Cổ phần Đầu tư Nam Long,Nam Long Investment Corporation,8633,Bất động sản,,485097383.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NNC,HOSE,Công ty Cổ phần Đá Núi Nhỏ,Nui Nho Stone Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,21920000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NSC,HOSE,Công ty Cổ phần Tập đoàn Giống cây trồng Việt Nam,Vietnam National Seed Group Joint Stock Company,3573,Nuôi trồng nông & hải sản,,17586988.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NTC,HOSE,Công ty Cổ phần Khu Công nghiệp Nam Tân Uyên,Nam Tan Uyen Joint Stock Corporation,8633,Bất động sản,,23999980.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NTL,HOSE,Công ty Cổ phần Phát triển Đô thị Từ Liêm,Tu Liem Urban Development Joint Stock Company,8633,Bất động sản,,121979900.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NVL,HOSE,Công ty Cổ phần Tập đoàn Đầu tư Địa ốc No Va,No Va Land Investment Group Corporation,8633,Bất động sản,,2403805052.0,1,0,ssi,2026-11-27T15:07:34+07:00
+NVT,HOSE,Công ty Cổ phần Bất động sản Du lịch Ninh Vân Bay,Ninh Van Bay Travel Real Estate Joint Stock Company,8633,Bất động sản,,90500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+OCB,HOSE,Ngân hàng Thương mại Cổ phần Phương Đông,Orient Commercial Joint Stock Bank,8355,Ngân hàng,,3062510126.0,1,0,ssi,2026-11-27T15:07:34+07:00
+OGC,HOSE,Công ty Cổ phần Tập đoàn Đại Dương,Ocean Group Joint Stock Company,8633,Bất động sản,,300000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+OPC,HOSE,Công ty Cổ phần Dược Phẩm OPC,OPC Pharmaceutial Joint Stock Company,4577,Dược phẩm,,74939163.0,1,0,ssi,2026-11-27T15:07:34+07:00
+ORS,HOSE,Công ty Cổ phần Chứng khoán Tiên Phong,Tien Phong Securities Corporation,8777,Môi giới chứng khoán,,623930904.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PAN,HOSE,Công ty Cổ phần Tập đoàn PAN,The PAN Group Joint Stock Company,3577,Thực phẩm,,258072996.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PDN,HOSE,Công ty Cổ phần Cảng Đồng Nai,Dong Nai Port Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,55565820.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PDR,HOSE,Công ty Cổ phần Phát triển Bất động sản Phát Đạt,Phat Dat Real Estate Development Corporation,8633,Bất động sản,,997809379.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PDV,HOSE,Công ty Cổ phần Vận tải và Tiếp vận Phương Đông Việt,Phuong Dong Viet Shipping and Logistics Corporation,2773,Vận tải Thủy,,79314926.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PET,HOSE,Tổng Công ty Cổ phần Dịch vụ Tổng hợp Dầu khí,Petrovietnam General Services Corporation,5379,Phân phối hàng chuyên dụng,,155356459.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PGC,HOSE,Tổng Công ty Gas Petrolimex - Công ty Cổ phần,Petrolimex Gas Corporation - Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,60342638.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PGD,HOSE,Công ty Cổ phần Phân phối khí thấp áp dầu khí Việt Nam,Petro Viet Nam Low Pressure Gas Distribution Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,98998266.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PGI,HOSE,Tổng Công ty Cổ phần Bảo hiểm Petrolimex,Petrolimex Insurance Corporation,8536,Bảo hiểm phi nhân thọ,,110896796.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PGV,HOSE,Tổng Công ty Phát điện 3 - Công ty Cổ phần,Power Generation Joint Stock Corporation 3,7535,Sản xuất & Phân phối Điện,,1213344881.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PHC,HOSE,Công ty Cổ phần Xây dựng Phục Hưng Holdings,Phuc Hung Holdings Construction Joint Stock Company,2357,Xây dựng,,50602094.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PHR,HOSE,Công ty Cổ phần Cao su Phước Hòa,Phuoc Hoa Rubber Joint Stock Company,1353,"Nhựa, cao su & sợi",,243897799.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PIT,HOSE,Công ty Cổ phần Xuất nhập khẩu Petrolimex,Petrolimex International Trading Joint Stock Company,5373,Bán lẻ phức hợp,,15199345.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PJT,HOSE,Công ty Cổ phần Vận tải Xăng dầu đường thủy Petrolimex,Petrolimex Joint Stock Tanker Company,2773,Vận tải Thủy,,24882785.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PLP,HOSE,Công ty Cổ phần Sản xuất và Công nghệ Nhựa Pha Lê,Pha Le Plastics Manufacturing and Technology Joint Stock Company,1353,"Nhựa, cao su & sợi",,90000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PMG,HOSE,Công ty Cổ phần Đầu tư và Sản xuất Petro Miền Trung,Petro Center Corporation,7573,Phân phối xăng dầu & khí đốt,,46336278.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PNC,HOSE,Công ty Cổ phần Văn hóa Phương Nam,Phuong Nam Cultural Joint Stock Company,5557,"Sách, ấn bản & sản phẩm văn hóa",,11040241.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PNJ,HOSE,Công ty Cổ phần Vàng bạc Đá quý Phú Nhuận,Phu Nhuan Jewelry Joint Stock Company,3767,Hàng cá nhân,,511891518.0,1,0,ssi,2026-11-27T15:07:34+07:00
+POW,HOSE,Tổng Công ty Điện lực Dầu khí Việt Nam - CTCP,PetroVietnam Power Corporation,7535,Sản xuất & Phân phối Điện,,3067845688.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PPC,HOSE,Công ty Cổ phần Nhiệt điện Phả Lại,Pha Lai Thermal Power Joint Stock Company,7535,Sản xuất & Phân phối Điện,,326235000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PTB,HOSE,Công ty Cổ phần Phú Tài,Phu Tai Joint Stock Company,1733,Lâm sản và Chế biến gỗ,,100407074.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PTC,HOSE,Công ty Cổ phần Đầu tư ICAPITAL,ICAPITAL Investment Joint Stock Company,2357,Xây dựng,,32307324.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PTL,HOSE,Công ty Cổ phần Victory Group,Victory Group Joint Stock Company,8633,Bất động sản,,100000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PVD,HOSE,Tổng Công ty Cổ phần Khoan và Dịch vụ khoan Dầu khí,PetroVietNam Drilling & Well Service Corporation,0573,Thiết bị và Dịch vụ Dầu khí,,928158191.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PVP,HOSE,Công ty Cổ phần Vận tải Dầu khí Thái Bình Dương,Pacific Petroleum Transportation Joint Stock Company,2779,Dịch vụ vận tải,,103702452.0,1,0,ssi,2026-11-27T15:07:34+07:00
+PVT,HOSE,Tổng Công ty Cổ phần Vận tải Dầu khí,PetroVietNam Transportation Corporation,2773,Vận tải Thủy,,516918938.0,1,0,ssi,2026-11-27T15:07:34+07:00
+QCG,HOSE,Công ty Cổ phần Quốc Cường Gia Lai,Quoc Cuong Gia Lai Joint Stock Company,8633,Bất động sản,,275129310.0,1,0,ssi,2026-11-27T15:07:34+07:00
+RAL,HOSE,Công ty Cổ phần Bóng đèn Phích nước Rạng Đông,Rang Dong Light Source and Vacuum Flask Joint Stock Company,3726,Thiết bị gia dụng,,23547419.0,1,0,ssi,2026-11-27T15:07:34+07:00
+REE,HOSE,Công ty Cổ phần Cơ điện Lạnh,Refrigeration Electrical Engineering Corporation,7535,Sản xuất & Phân phối Điện,,623399036.0,1,0,ssi,2026-11-27T15:07:34+07:00
+RYG,HOSE,Công ty Cổ phần Sản xuất và Đầu tư Hoàng Gia,Royal Manufacture And Investment Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,69600034.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SAM,HOSE,Công ty Cổ phần SAM Holdings,SAM Holdings Corporation,9578,Thiết bị viễn thông,,402753343.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SAV,HOSE,Công ty Cổ phần Hợp tác Kinh tế và Xuất nhập khẩu Savimex,Savimex Corporation,1733,Lâm sản và Chế biến gỗ,,27730480.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SBA,HOSE,Công ty Cổ phần Sông Ba,Song Ba Joint Stock Company,7535,Sản xuất & Phân phối Điện,,63510454.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SBG,HOSE,Công ty Cổ Phần Tập Đoàn Cơ Khí Công Nghệ Cao Siba,Siba High-tech Mechanical Group Joint Stock Company,2727,Công nghiệp phức hợp,,61841417.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SBT,HOSE,Công ty Cổ phần Thành Thành Công - Biên Hòa,Thanh Thanh Cong - Bien Hoa Joint Stock Company,3577,Thực phẩm,,934634155.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SBV,HOSE,Công ty Cổ phần Siam Brothers Việt Nam,Siam Brothers Vietnam Joint Stock Company,5379,Phân phối hàng chuyên dụng,,28732558.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SCR,HOSE,Công ty Cổ phần Địa Ốc Sài Gòn Thương Tín,Sai Gon Thuong Tin Real Estate Joint Stock Company,8633,Bất động sản,,430595036.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SCS,HOSE,Công ty Cổ phần Dịch vụ Hàng hóa Sài Gòn,Saigon Cargo Service Corporation,5751,Dịch vụ hàng không,,95907682.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SFC,HOSE,Công ty Cổ phần Nhiên liệu Sài Gòn,Saigon Fuel Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,11291459.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SFG,HOSE,Công ty Cổ phần Phân bón Miền Nam,The Southern Fertilizer Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,47897333.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SFI,HOSE,Công ty Cổ phần Đại lý Vận tải SAFI,Sea And Air Freight International,2773,Vận tải Thủy,,26377046.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SGN,HOSE,Công ty Cổ phần Phục vụ mặt đất Sài Gòn,Saigon Ground Services Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,33581691.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SGR,HOSE,Công ty Cổ phần Tổng Công ty Cổ phần Địa ốc Sài Gòn,Saigon Real Estate Group Joint Stock Company,8633,Bất động sản,,83849864.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SGT,HOSE,Công ty Cổ phần Công nghệ Viễn thông Sài Gòn,Saigon Telecommunication And Technologies Corporation,9535,Internet,,148003518.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SHA,HOSE,Công ty Cổ phần Sơn Hà Sài Gòn,Son Ha Sai Gon Joint Stock Company,1757,Thép và sản phẩm thép,,35118632.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SHI,HOSE,Công ty Cổ phần Quốc tế Sơn Hà,Sonha International Corporation,1757,Thép và sản phẩm thép,,170268409.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SHP,HOSE,Công ty Cổ phần Thủy điện Miền Nam,Southern Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,101206352.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SIP,HOSE,Công ty Cổ phần Đầu tư Sài Gòn VRG,Saigon VRG Investment Corporation,8633,Bất động sản,,242112943.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SJD,HOSE,Công ty Cổ phần Thủy điện Cần Đơn,Can Don Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,68998620.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SJS,HOSE,Công ty Cổ phần SJ Group,SJ Group Joint Stock Company,8633,Bất động sản,,297474828.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SKG,HOSE,Công ty Cổ phần Tàu Cao tốc Superdong - Kiên Giang,Superdong - Kien Giang Fast Ferry Joint Stock Company,5759,Vận tải hành khách & Du lịch,,66497697.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SMA,HOSE,Công ty Cổ phần Thiết bị Phụ tùng Sài Gòn,Saigon Machinery Spare Parts Joint Stock Company,7535,Sản xuất & Phân phối Điện,,20352836.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SMB,HOSE,Công ty Cổ phần Bia Sài Gòn - Miền Trung,Sai Gon - Mien Trung Beer Joint Stock Company,3533,Sản xuất bia,,29846648.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SMC,HOSE,Công ty Cổ phần Đầu tư Thương mại SMC,SMC Trading Investment Joint Stock Company,1757,Thép và sản phẩm thép,,73678587.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SPM,HOSE,Công ty Cổ phần S.P.M,S.P.M Corporation,4577,Dược phẩm,,14000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SRC,HOSE,Công ty Cổ phần Cao su Sao Vàng,Sao Vang Rubber Joint Stock Company,3357,Lốp xe,,36484124.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SRF,HOSE,Công ty Cổ phần Searefico,Searefico Corporation,2757,Máy công nghiệp,,35566780.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SSC,HOSE,Công ty Cổ phần Giống cây trồng Miền Nam,Southern Seed Corporation,3573,Nuôi trồng nông & hải sản,,14992367.0,1,0,ssi,2026-11-27T15:07:34+07:00
+STG,HOSE,Công ty Cổ phần Kho Vận Miền Nam,South Logistics Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,98253357.0,1,0,ssi,2026-11-27T15:07:34+07:00
+STK,HOSE,Công ty Cổ phần Sợi Thế Kỷ,Century Synthetic Fiber Corporation,3763,Hàng May mặc,,154135020.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SVC,HOSE,Công ty Cổ phần Dịch vụ tổng hợp Sài Gòn,SaiGon General Service Corporation,3353,Sản xuất ô tô,,93278289.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SVD,HOSE,Công ty Cổ phần Đầu tư & Thương mại Vũ Đăng,Vu Dang Investment & Trading Joint Stock Company,3763,Hàng May mặc,,27605908.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SVT,HOSE,Công ty Cổ phần Công nghệ Sài Gòn Viễn Đông,Sai Gon Vien Dong Technology Joint Stock Company,5377,Dịch vụ tiêu dùng chuyên ngành,,17310978.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SZC,HOSE,Công ty Cổ phần Sonadezi Châu Đức,Sonadezi Chau Duc Shareholding Company,8633,Bất động sản,,179985863.0,1,0,ssi,2026-11-27T15:07:34+07:00
+SZL,HOSE,Công ty Cổ phần Sonadezi Long Thành,Sonadezi Long Thanh Shareholding Company,8633,Bất động sản,,48961384.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TAL,HOSE,Công Ty Cổ Phần Đầu Tư Bất Động Sản Taseco,Taseco Land Investment Joint Stock Company,8633,Bất động sản,,503999708.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TBC,HOSE,Công ty Cổ phần Thủy điện Thác Bà,Thac Ba Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,63500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCH,HOSE,Công ty Cổ phần Đầu tư Dịch vụ Tài chính Hoàng Huy,Hoang Huy Investment Financial Services Joint Stock Company,8633,Bất động sản,,1003312808.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCI,HOSE,Công ty Cổ phần Chứng khoán Thành Công,ThanhCong Securities Company,8777,Môi giới chứng khoán,,115620964.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCL,HOSE,Công ty Cổ phần Đại lý Giao nhận Vận tải Xếp dỡ Tân Cảng,Tan Cang Logistics and Stevedoring Join Stock Company,2779,Dịch vụ vận tải,,30158436.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCM,HOSE,Công ty Cổ phần Dệt may - Đầu tư - Thương mại Thành Công,Thanh Cong Textile Garment Investment Trading Joint Stock Company,3763,Hàng May mặc,,117739077.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCO,HOSE,Công ty Cổ phần Janus Group,Janus Group Joint Stock Company,3573,Nuôi trồng nông & hải sản,,57320622.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCR,HOSE,Công ty Cổ phần Công nghiệp Gốm sứ TAICERA,Taicera Enterprise Company,2353,Vật liệu xây dựng & Nội thất,,10373190.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCT,HOSE,Công ty Cổ phần Cáp treo Núi Bà Tây Ninh,Tay Ninh Cable Car Tour Company,5759,Vận tải hành khách & Du lịch,,12788000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TCX,HOSE,Công ty Cổ phần Chứng khoán Kỹ Thương,Techcom Securities Joint Stock Company,8777,Môi giới chứng khoán,,3329339823.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TDC,HOSE,Công ty Cổ phần Kinh doanh và Phát triển Bình Dương,Binhduong Trade And Development Joint Stock Company,8637,"Tư Vấn, Định giá, Môi giới Bất động sản",,127228000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TDG,HOSE,Công ty Cổ phần Đầu tư TDG Global,TDG Global Investment Joint Stock Company,7573,Phân phối xăng dầu & khí đốt,,24211190.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TDH,HOSE,Công ty Cổ phần Phát triển Nhà Thủ Đức,Thu Duc Housing Development Corporation,8633,Bất động sản,,112652767.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TDM,HOSE,Công ty Cổ phần Nước Thủ Dầu Một,Thu Dau Mot Water Joint Stock Company,7577,Nước,,122210000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TDP,HOSE,Công ty Cổ phần Thuận Đức,Thuan Duc Joint Stock Company,2723,Containers & Đóng gói,,103069382.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TDW,HOSE,Công ty Cổ phần Cấp nước Thủ Đức,Thu Duc Water Supply Joint Stock Company,7577,Nước,,8500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TEG,HOSE,Công ty Cổ phần Trường Thành Energy Group,Truong Thanh Energy Group Joint Stock Company,8633,Bất động sản,,120806562.0,1,0,ssi,2026-11-27T15:07:34+07:00
+THG,HOSE,Công ty Cổ phần Đầu tư và Xây dựng Tiền Giang,Tien Giang Investment and Construction Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,35176307.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TIP,HOSE,Công ty Cổ phần Phát triển Khu công nghiệp Tín Nghĩa,Tin Nghia Industrial Park Development Joint Stock Company,8633,Bất động sản,,65007857.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TIX,HOSE,Công ty Cổ phần Sản xuất Kinh doanh Xuất nhập khẩu Dịch vụ và Đầu tư Tân Bình,Tan Binh Import - Export Joint Stock Corporation,8633,Bất động sản,,30000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TLD,HOSE,Công ty Cổ phần Đầu tư Xây dựng và Phát triển Đô thị Thăng Long,Thang Long Urban Development and Construction Investment Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,81627310.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TLG,HOSE,Công ty Cổ phần Tập đoàn Thiên Long,Thien Long Group Corporation,3724,Đồ gia dụng một lần,,96528340.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TLH,HOSE,Công ty Cổ phần Tập đoàn Thép Tiến Lên,Tien Len Steel Corporation Joint - Stock Company,1757,Thép và sản phẩm thép,,112320017.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TMP,HOSE,Công ty Cổ phần Thủy điện Thác Mơ,Thac Mo Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,70000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TMS,HOSE,Công ty Cổ phần Transimex,Transimex Corporation,2777,"Kho bãi, hậu cần và bảo dưỡng",,184824103.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TMT,HOSE,Công ty Cổ phần Ô tô TMT,TMT Motors Corporation,3353,Sản xuất ô tô,,37287680.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TNC,HOSE,Công ty Cổ phần Cao su Thống Nhất,Thong Nhat Rubber Joint Stock Company,1353,"Nhựa, cao su & sợi",,19250000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TNH,HOSE,Công ty Cổ phần Tập đoàn Bệnh viện TNH,TNH Hospital Group Joint Stock Company,4533,Chăm sóc y tế,,165799943.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TNI,HOSE,Công ty Cổ phần Tập đoàn Thành Nam,Thanh Nam Group Joint Stock Company,1757,Thép và sản phẩm thép,,52500000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TNT,HOSE,Công ty Cổ phần Tập đoàn TNT,TNT Group Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,51000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TPC,HOSE,Công ty Cổ phần Nhựa Tân Đại Hưng,Tan Dai Hung Plastic Joint Stock Company,1353,"Nhựa, cao su & sợi",,16816956.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TRA,HOSE,Công ty Cổ phần Traphaco,Traphaco Joint Stock Company,4577,Dược phẩm,,82904213.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TRC,HOSE,Công ty Cổ phần Cao su Tây Ninh,Tay Ninh Rubber Joint Stock Company,1353,"Nhựa, cao su & sợi",,120000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TSA,HOSE,Công ty Cổ Phần Đầu Tư Và Xây Lắp Trường Sơn,Truong Son Investment And Construction Joint Stock Company,2357,Xây dựng,,41224994.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TSC,HOSE,Công ty Cổ phần Vật tư Kỹ thuật Nông nghiệp Cần Thơ,Techno - Agricultural Supplying Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,196858925.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TTA,HOSE,Công ty Cổ phần Đầu tư Xây dựng và Phát triển Trường Thành,Truong Thanh Development and Construction Investment Joint Stock Company,7535,Sản xuất & Phân phối Điện,,178559087.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TTE,HOSE,Công ty Cổ phần Đầu tư Năng lượng Trường Thịnh,Truong Thinh Energy Investment Joint Stock Company,7535,Sản xuất & Phân phối Điện,,28490400.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TTF,HOSE,Công ty Cổ phần Tập đoàn Kỹ nghệ Gỗ Trường Thành,Truong Thanh Furniture Corporation,1733,Lâm sản và Chế biến gỗ,,393548302.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TVB,HOSE,Công ty Cổ phần Chứng khoán T-Cap,T-Cap Securities Joint Stock Corporation,8777,Môi giới chứng khoán,,112097019.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TVS,HOSE,Công ty Cổ phần Chứng khoán Thiên Việt,Thien Viet Securities Joint-Stock Company,8777,Môi giới chứng khoán,,244643477.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TVT,HOSE,Tổng Công ty Việt Thắng - CTCP,Viet Thang Corporation,3763,Hàng May mặc,,21000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+TYA,HOSE,Công ty Cổ phần Dây và Cáp điện Taya Việt Nam,Taya (VIET NAM) Electric Wire and Cable Joint Stock Company,2733,Hàng điện & điện tử,,6134773.0,1,0,ssi,2026-11-27T15:07:34+07:00
+UIC,HOSE,Công ty Cổ phần Đầu tư Phát triển Nhà và Đô thị IDICO,Idico Urban and House Development Joint stock Company,7535,Sản xuất & Phân phối Điện,,8308000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VAB,HOSE,Ngân hàng Thương mại Cổ phần Việt Á,Vietnam-Asia Commercial Joint Stock Bank,8355,Ngân hàng,,902075041.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VBB,HOSE,Ngân hàng Thương mại Cổ phần Việt Nam Thương Tín,Vietnam Thuong Tin Commercial Joint Stock Bank,8355,Ngân hàng,,1184586604.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VCA,HOSE,Công ty Cổ phần Thép VICASA,VICASA Steel Joint Stock Company,1757,Thép và sản phẩm thép,,15187322.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VCF,HOSE,Công ty Cổ phần VinaCafé Biên Hòa,VinaCafé Bien Hoa Joint Stock Company,3537,Đồ uống & giải khát,,26579135.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VCG,HOSE,Tổng Công ty Cổ phần Xuất nhập khẩu và Xây dựng Việt Nam,Viet Nam Construction And Import - Export Joint Stock Corporation,2357,Xây dựng,,698176245.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VCI,HOSE,Công ty Cổ phần Chứng khoán Vietcap,Vietcap Securities Joint Stock Company,8777,Môi giới chứng khoán,,1152231925.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VCK,HOSE,Công ty Cổ phần Chứng Khoán VPS,VPS Securities Joint Stock Company,8777,Môi giới chứng khoán,,2434919704.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VDP,HOSE,Công ty Cổ phần Dược phẩm Trung ương VIDIPHA,VIDIPHA Central Pharmaceutical Joint - Stock Company,4577,Dược phẩm,,22083392.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VDS,HOSE,Công ty Cổ phần Chứng khoán Rồng Việt,Viet Dragon Securities Corporation,8777,Môi giới chứng khoán,,272000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VFG,HOSE,Công ty Cổ phần Khử trùng Việt Nam,Viet Nam Fumigation Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,41714614.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VGC,HOSE,Tổng Công ty Viglacera - Công ty Cổ phần,Viglacera Corporation - JSC,2353,Vật liệu xây dựng & Nội thất,,448350000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VHC,HOSE,Công ty Cổ phần Vĩnh Hoàn,Vinh Hoan Corporation,3573,Nuôi trồng nông & hải sản,,209453159.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VID,HOSE,Công ty Cổ phần Đầu tư Phát triển Thương mại Viễn Đông,Vien Dong Investment Development Trading Corporation,1737,Sản xuất giấy,,40836069.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VIP,HOSE,Công ty Cổ phần Vận tải Xăng dầu VIPCO,Vietnam Petroleum Transport Joint Stock Company,2773,Vận tải Thủy,,68470941.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VIX,HOSE,Công ty Cổ phần Chứng khoán VIX,VIX Securities Joint Stock Company,8777,Môi giới chứng khoán,,2572788533.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VMD,HOSE,Công ty Cổ phần Y Dược phẩm Vimedimex,Vimedimex Medi - Pharma Joint Stock Company,4577,Dược phẩm,,15440268.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VND,HOSE,Công ty Cổ phần Chứng khoán VNDIRECT,VNDIRECT Securities Corporation,8777,Môi giới chứng khoán,,1522299908.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VNG,HOSE,Công ty Cổ phần Du Lịch Thành Thành Công,Thanh Thanh Cong Tourism Joint Stock Company,5753,Khách sạn,,97276608.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VNL,HOSE,Công ty Cổ phần Logistics Vinalink,Vinalink Logistics Joint Stock Company,2779,Dịch vụ vận tải,,14808787.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VNS,HOSE,Công ty Cổ phần Ánh Dương Việt Nam,Vietnam Sun Corporation,5759,Vận tải hành khách & Du lịch,,67859192.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VOS,HOSE,Công ty Cổ phần Vận tải Biển Việt Nam,Viet Nam Ocean Shipping Joint Stock Company,2773,Vận tải Thủy,,140000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPD,HOSE,Công ty Cổ phần Phát triển Điện lực Việt Nam,Vietnam Power Development Joint Stock Company,7535,Sản xuất & Phân phối Điện,,106589629.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPG,HOSE,Công ty Cổ phần Đầu tư Thương mại Xuất nhập khẩu Việt Phát,Viet Phat Import Export Trading Investment Joint Stock Company,1775,Khai khoáng,,88415751.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPH,HOSE,Công ty Cổ phần Vạn Phát Hưng,Van Phat Hung Corporation,8633,Bất động sản,,95357800.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPI,HOSE,Công ty Cổ phần Phát triển Bất động sản Văn Phú,Van Phu Real Estate Development Joint Stock Company,8633,Bất động sản,,352054374.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPL,HOSE,Công ty Cổ phần Vinpearl,Vinpearl Joint Stock Company,5755,Dịch vụ giải trí,,1793300377.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPS,HOSE,Công ty Cổ phần Thuốc sát trùng Việt Nam,Vietnam Pesticide Joint Stock Company,1357,"Sản phẩm hóa dầu, Nông dược & Hóa chất khác",,24460792.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VPX,HOSE,Công ty Cổ phần Chứng khoán VPBank,VPBank Securities JSC,8777,Môi giới chứng khoán,,1875000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VRC,HOSE,Công ty Cổ phần Bất động sản và Đầu tư VRC,VRC Real Estate and Investment Joint Stock Company,8633,Bất động sản,,50000000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VSC,HOSE,Công ty Cổ phần Container Việt Nam,Viet Nam Container Shipping Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,374370362.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VSH,HOSE,Công ty Cổ phần Thủy điện Vĩnh Sơn - Sông Hinh,Vinh Son - Song Hinh Hydropower Joint Stock Company,7535,Sản xuất & Phân phối Điện,,236241246.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VSI,HOSE,Công ty Cổ phần Đầu tư và Xây dựng Cấp thoát nước,Water Supply Sewerage Construction and Investment Joint Stock Company,2357,Xây dựng,,13200000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VTB,HOSE,Công ty Cổ phần Viettronics Tân Bình,Viettronics Tan Binh Joint Stock Company,2733,Hàng điện & điện tử,,11982050.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VTO,HOSE,Công ty Cổ phần Vận tải Xăng dầu VITACO,Vietnam Tanker Joint Stock Company,2773,Vận tải Thủy,,79866666.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VTP,HOSE,Tổng Công ty Cổ phần Bưu chính Viettel,Viettel Post Joint Stock Corporation,2771,Chuyển phát nhanh,,201885171.0,1,0,ssi,2026-11-27T15:07:34+07:00
+VVS,HOSE,Công ty Cổ phần Đầu tư Phát triển Máy Việt Nam,Vietnam Machine Investment Development Joint Stock Company,3353,Sản xuất ô tô,,43050000.0,1,0,ssi,2026-11-27T15:07:34+07:00
+YBM,HOSE,Công ty Cổ phần Khoáng sản Công nghiệp Yên Bái,YBM Joint Stock Company,1775,Khai khoáng,,32174525.0,1,0,ssi,2026-11-27T15:07:34+07:00
+YEG,HOSE,Công ty Cổ phần Tập đoàn Yeah1,Yeah1 Group Corporation,5553,Giải trí & Truyền thông,,222226448.0,1,0,ssi,2026-11-27T15:07:34+07:00
+C32,HOSE,Công ty Cổ phần Đầu tư và Xây dựng 3-2,3-2 Investment and Construction Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,30059290.0,0,0,ssi,2026-11-27T15:07:34+07:00
+C47,HOSE,Công ty Cổ phần Xây dựng 47,Construction Joint Stock Company 47,2357,Xây dựng,,36342269.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2515,HOSE,Chứng quyền.ACB.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2517,HOSE,Chứng quyền ACB/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2603,HOSE,Chứng quyền ACB/TCBS/C/EU/12M/CASH/02,,,,TCX,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2604,HOSE,Chứng quyền ACB/LPBS/Call/EU/Cash/12M/02,,,,LPBS,2800000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2606,HOSE,Chứng quyền ACB-HSC-MET04,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2607,HOSE,Chứng quyền ACB.9M.SSV.C.EU.Cash.26.01,,,,SSV,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2610,HOSE,Chứng quyền.ACB.KIS.7M.02,,,,KIS,1000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2614,HOSE,Chứng quyền ACB-HSC-6M-2001,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2615,HOSE,Chứng quyền.ACB.VNDS.M.CA.T.10T.2026.1,,,,VNDS,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2616,HOSE,Chứng quyền ACB/MBS/6M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2617,HOSE,Chứng quyền ACB.6M.SSV.C.EU.Cash.26.02,,,,SSV,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2618,HOSE,Chứng quyền ACB.9M.SSV.C.EU.Cash.26.02,,,,SSV,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2619,HOSE,Chứng quyền ACB/LPBS/Call/EU/Cash/6M/06,,,,LPBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2620,HOSE,Chứng quyền ACB/LPBS/Call/EU/Cash/9M/08,,,,LPBS,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2621,HOSE,Chứng quyền ACB/4M-1/SSI/2026-03,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2622,HOSE,Chứng quyền ACB/5M-1/SSI/2026-02,,,,SSI,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2623,HOSE,Chứng quyền ACB/7M-1/SSI/2026-02,,,,SSI,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2624,HOSE,Chứng quyền ACB/VIETCAP/M/Au/T/7M/A6,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2625,HOSE,Chứng quyền ACB/MSVN/7M/0126,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2626,HOSE,Chứng quyền.ACB.KIS.4M.03,,,,KIS,1000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2627,HOSE,Chứng quyền.ACB.KIS.7M.04,,,,KIS,1000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2628,HOSE,Chứng quyền.ACB.KIS.9M.05,,,,KIS,1000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2629,HOSE,Chứng quyền ACB/VPBANKS/6M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2630,HOSE,Chứng quyền ACB/BSC/C/9M/EU/Cash/2025-01,,,,BSC,2500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2631,HOSE,Chứng quyền.ACB.VNDS.M.CA.T.8T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2632,HOSE,Chứng quyền.ACB.VNDS.M.CA.T.10T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2633,HOSE,Chứng quyền ACB.6M.SSV.C.EU.Cash.26.03,,,,SSV,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2634,HOSE,Chứng quyền ACB.9M.SSV.C.EU.Cash.26.03,,,,SSV,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2635,HOSE,Chứng quyền ACB-HSC-8M-2101,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CACB2636,HOSE,Chứng quyền ACB-HSC-10M-2102,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2529,HOSE,Chứng quyền.FPT.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2533,HOSE,Chứng quyền FPT/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2603,HOSE,Chứng quyền FPT/TCBS/C/EU/12M/CASH/02,,,,TCX,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2604,HOSE,Chứng quyền FPT/LPBS/Call/EU/Cash/12M/14,,,,LPBS,3200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2609,HOSE,Chứng quyền FPT-HSC-MET19,,,,HSC,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2610,HOSE,Chứng quyền FPT/ACBS/Call/EU/Cash/10M/93,,,,ACBS,19000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2611,HOSE,Chứng quyền FPT.01.PHS.C.EU.Cash.11M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2612,HOSE,Chứng quyền FPT.06.PHS.C.EU.Cash.10M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2614,HOSE,Chứng quyền FPT.9M.SSV.C.EU.Cash.26.01,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2615,HOSE,Chứng quyền FPT/MSVN/10M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2617,HOSE,Chứng quyền.FPT.KIS.7M.09,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2621,HOSE,Chứng quyền FPT-HSC-6M-2001,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2622,HOSE,Chứng quyền FPT-HSC-9M-2002,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2623,HOSE,Chứng quyền.FPT.VNDS.M.CA.T.6T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2624,HOSE,Chứng quyền.FPT.VNDS.M.CA.T.12T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2625,HOSE,Chứng quyền FPT.6M.SSV.C.EU.Cash.26.02,,,,SSV,2200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2626,HOSE,Chứng quyền FPT.9M.SSV.C.EU.Cash.26.02,,,,SSV,2200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2627,HOSE,Chứng quyền FPT/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2628,HOSE,Chứng quyền FPT/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2629,HOSE,Chứng quyền FPT/LPBS/Call/EU/Cash/9M/33,,,,LPBS,21000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2630,HOSE,Chứng quyền FPT/LPBS/Call/EU/Cash/6M/34,,,,LPBS,19000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2631,HOSE,Chứng quyền FPT/ACBS/8M/101 Thời hạn 8 tháng,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2632,HOSE,Chứng quyền FPT/4M-1/SSI/2026-03,,,,SSI,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2633,HOSE,Chứng quyền FPT/5M-1/SSI/2026-02,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2634,HOSE,Chứng quyền FPT/7M-1/SSI/2026-02,,,,SSI,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2635,HOSE,Chứng quyền FPT/VIETCAP/M/Au/T/7M/A9,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2636,HOSE,Chứng quyền FPT/ACBS/7M/116,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2637,HOSE,Chứng quyền FPT/PINETREE/4M/26-01,,,,PINETREE,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2638,HOSE,Chứng quyền FPT/PINETREE/7M/26-02,,,,PINETREE,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2639,HOSE,Chứng quyền FPT/MSVN/7M/0226,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2640,HOSE,Chứng quyền FPT/MSVN/10M/0326,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2641,HOSE,Chứng quyền.FPT.KIS.4M.10,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2642,HOSE,Chứng quyền.FPT.KIS.6M.11,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2643,HOSE,Chứng quyền.FPT.KIS.8M.12,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2644,HOSE,Chứng quyền FPT/VPBANKS/8M/2601,,,,VPX,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2645,HOSE,Chứng quyền FPT/BSC/C/12M/EU/Cash/2025-01,,,,BSC,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2646,HOSE,Chứng quyền.FPT.VNDS.M.CA.T.7T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2647,HOSE,Chứng quyền.FPT.VNDS.M.CA.T.9T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2648,HOSE,Chứng quyền FPT.6M.SSV.C.EU.Cash.26.03,,,,SSV,2200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2649,HOSE,Chứng quyền FPT.9M.SSV.C.EU.Cash.26.03,,,,SSV,2200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2650,HOSE,Chứng quyền FPT-HSC-8M-2101,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CFPT2651,HOSE,Chứng quyền FPT-HSC-10M-2102,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2509,HOSE,Chứng quyền.HDB.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2603,HOSE,Chứng quyền HDB.02.PHS.C.EU.Cash.12M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2605,HOSE,Chứng quyền HDB.9M.SSV.C.EU.Cash.26.01,,,,SSV,2500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2607,HOSE,Chứng quyền.HDB.KIS.7M.29,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2608,HOSE,Chứng quyền.HDB.VNDS.M.CA.T.6T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2609,HOSE,Chứng quyền.HDB.VNDS.M.CA.T.12T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2610,HOSE,Chứng quyền HDB/MBS/6M/26-01,,,,MBS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2611,HOSE,Chứng quyền HDB.6M.SSV.C.EU.Cash.26.02,,,,SSV,2500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2612,HOSE,Chứng quyền HDB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2613,HOSE,Chứng quyền HDB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2614,HOSE,Chứng quyền HDB/LPBS/Call/EU/Cash/9M/09,,,,LPBS,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2615,HOSE,Chứng quyền HDB/LPBS/Call/EU/Cash/6M/12,,,,LPBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2616,HOSE,Chứng quyền HDB/MSVN/7M/0126,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2617,HOSE,Chứng quyền.HDB.KIS.4M.30,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2618,HOSE,Chứng quyền.HDB.KIS.6M.31,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2619,HOSE,Chứng quyền.HDB.KIS.8M.32,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2620,HOSE,Chứng quyền HDB/VPBANKS/8M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2621,HOSE,Chứng quyền.HDB.VNDS.M.CA.T.6T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2622,HOSE,Chứng quyền.HDB.VNDS.M.CA.T.9T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHDB2623,HOSE,Chứng quyền HDB.6M.SSV.C.EU.Cash.26.03,,,,SSV,2500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2539,HOSE,Chứng quyền.HPG.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2541,HOSE,Chứng quyền HPG/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2603,HOSE,Chứng quyền HPG/TCBS/C/EU/12M/CASH/02,,,,TCX,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2605,HOSE,Chứng quyền HPG/LPBS/Call/EU/Cash/12M/16,,,,LPBS,3200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2606,HOSE,Chứng quyền HPG/VPBANKS/C/EU/12M/CASH/25-02,,,,VPX,9000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2609,HOSE,Chứng quyền HPG-HSC-MET18,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2610,HOSE,Chứng quyền HPG.12M.SSV.C.EU.Cash.25.02,,,,SSV,1500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2613,HOSE,Chứng quyền HPG.07.PHS.C.EU.Cash.10M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2615,HOSE,Chứng quyền HPG.9M.SSV.C.EU.Cash.26.01,,,,SSV,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2616,HOSE,Chứng quyền HPG/MSVN/7M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2617,HOSE,Chứng quyền HPG/MSVN/10M/0226,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2618,HOSE,Chứng quyền.HPG.KIS.7M.58,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2625,HOSE,Chứng quyền HPG/ACBS/8M/102 Thời hạn 8 tháng,,,,ACBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2626,HOSE,Chứng quyền HPG-HSC-6M-2001,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2627,HOSE,Chứng quyền HPG-HSC-9M-2002,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2628,HOSE,Chứng quyền.HPG.VNDS.M.CA.T.12T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2629,HOSE,Chứng quyền HPG/MBS/9M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2630,HOSE,Chứng quyền HPG.01.10M.KBSV.C.EU.Cash,,,,KBSV,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2631,HOSE,Chứng quyền HPG.6M.SSV.C.EU.Cash.26.02,,,,SSV,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2632,HOSE,Chứng quyền HPG.9M.SSV.C.EU.Cash.26.02,,,,SSV,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2633,HOSE,Chứng quyền HPG/LPBS/Call/EU/Cash/9M/35,,,,LPBS,24000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2634,HOSE,Chứng quyền HPG/LPBS/Call/EU/Cash/6M/36,,,,LPBS,21000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2635,HOSE,Chứng quyền HPG/4M-1/SSI/2026-03,,,,SSI,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2636,HOSE,Chứng quyền HPG/4M-2/SSI/2026-03,,,,SSI,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2637,HOSE,Chứng quyền HPG/5M-1/SSI/2026-02,,,,SSI,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2638,HOSE,Chứng quyền HPG/5M-2/SSI/2026-02,,,,SSI,19000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2639,HOSE,Chứng quyền HPG/7M-1/SSI/2026-02,,,,SSI,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2640,HOSE,Chứng quyền HPG/7M-2/SSI/2026-02,,,,SSI,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2641,HOSE,Chứng quyền HPG/VIETCAP/M/Au/T/7M/A9,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2642,HOSE,Chứng quyền HPG/ACBS/7M/117,,,,ACBS,28000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2643,HOSE,Chứng quyền HPG/PINETREE/4M/26-01,,,,PINETREE,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2644,HOSE,Chứng quyền HPG/PINETREE/10M/26-03,,,,PINETREE,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2645,HOSE,Chứng quyền HPG/MSVN/7M/0326,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2646,HOSE,Chứng quyền HPG/MSVN/10M/0426,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2647,HOSE,Chứng quyền.HPG.KIS.4M.59,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2648,HOSE,Chứng quyền.HPG.KIS.5M.60,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2649,HOSE,Chứng quyền.HPG.KIS.6M.61,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2650,HOSE,Chứng quyền.HPG.KIS.7M.62,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2651,HOSE,Chứng quyền.HPG.KIS.9M.63,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2652,HOSE,Chứng quyền.HPG.KIS.10M.64,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2653,HOSE,Chứng quyền HPG/VPBANKS/6M/2601,,,,VPX,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2654,HOSE,Chứng quyền HPG/BSC/C/12M/EU/Cash/2025-01,,,,BSC,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2655,HOSE,Chứng quyền.HPG.VNDS.M.CA.T.7T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2656,HOSE,Chứng quyền.HPG.VNDS.M.CA.T.10T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2657,HOSE,Chứng quyền HPG.6M.SSV.C.EU.Cash.26.03,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2658,HOSE,Chứng quyền HPG.9M.SSV.C.EU.Cash.26.03,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2659,HOSE,Chứng quyền HPG-HSC-8M-2101,,,,HSC,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CHPG2660,HOSE,Chứng quyền HPG-HSC-10M-2102,,,,HSC,20000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2603,HOSE,Chứng quyền LPB/MSVN/7M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2604,HOSE,Chứng quyền LPB/MSVN/10M/0226,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2606,HOSE,Chứng quyền.LPB.KIS.7M.08,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2607,HOSE,Chứng quyền LPB/MBS/6M/26-01,,,,MBS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2608,HOSE,Chứng quyền LPB.6M.SSV.C.EU.Cash.26.02,,,,SSV,2500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2609,HOSE,Chứng quyền LPB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2610,HOSE,Chứng quyền LPB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2611,HOSE,Chứng quyền.LPB.KIS.4M.09,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2612,HOSE,Chứng quyền.LPB.KIS.5M.10,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2613,HOSE,Chứng quyền.LPB.KIS.6M.11,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2614,HOSE,Chứng quyền.LPB.KIS.7M.12,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2615,HOSE,Chứng quyền.LPB.KIS.9M.13,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2616,HOSE,Chứng quyền LPB/VPBANKS/8M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CLPB2617,HOSE,Chứng quyền LPB.6M.SSV.C.EU.Cash.26.03,,,,SSV,2400000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2521,HOSE,Chứng quyền.MBB.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2523,HOSE,Chứng quyền MBB/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2603,HOSE,Chứng quyền MBB/TCBS/C/EU/12M/CASH/02,,,,TCX,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2605,HOSE,Chứng quyền MBB/LPBS/Call/EU/Cash/12M/04,,,,LPBS,3200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2609,HOSE,Chứng quyền MBB-HSC-MET20,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2610,HOSE,Chứng quyền MBB.01.PHS.C.EU.Cash.10M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2614,HOSE,Chứng quyền MBB/ACBS/8M/103 Thời hạn 8 tháng,,,,ACBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2615,HOSE,Chứng quyền MBB-HSC-6M-2001,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2616,HOSE,Chứng quyền MBB-HSC-9M-2002,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2617,HOSE,Chứng quyền.MBB.VNDS.M.CA.T.6T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2618,HOSE,Chứng quyền.MBB.VNDS.M.CA.T.12T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2619,HOSE,Chứng quyền MBB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2620,HOSE,Chứng quyền MBB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2621,HOSE,Chứng quyền MBB/LPBS/Call/EU/Cash/9M/13,,,,LPBS,24000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2622,HOSE,Chứng quyền MBB/LPBS/Call/EU/Cash/6M/15,,,,LPBS,21000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2623,HOSE,Chứng quyền MBB/VIETCAP/M/Au/T/7M/A8,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2624,HOSE,Chứng quyền MBB/ACBS/7M/118,,,,ACBS,28000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2625,HOSE,Chứng quyền MBB/VPBANKS/8M/2601,,,,VPX,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2626,HOSE,Chứng quyền MBB/BSC/C/12M/EU/Cash/2025-01,,,,BSC,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2627,HOSE,Chứng quyền.MBB.VNDS.M.CA.T.10T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2628,HOSE,Chứng quyền MBB.6M.SSV.C.EU.Cash.26.03,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2629,HOSE,Chứng quyền MBB-HSC-8M-2101,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMBB2630,HOSE,Chứng quyền MBB-HSC-10M-2102,,,,HSC,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2522,HOSE,Chứng quyền.MSN.VND.M.CA.T.2025.2,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2601,HOSE,Chứng quyền MSN/LPBS/Call/EU/Cash/12M/18,,,,LPBS,3200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2609,HOSE,Chứng quyền MSN/ACBS/Call/EU/Cash/10M/94,,,,ACBS,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2611,HOSE,Chứng quyền MSN/MSVN/10M/0226,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2612,HOSE,Chứng quyền MSN/MSVN/7M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2615,HOSE,Chứng quyền.MSN.KIS.7M.45,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2619,HOSE,Chứng quyền MSN-HSC-9M-2001,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2620,HOSE,Chứng quyền.MSN.VNDS.M.CA.T.10T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2621,HOSE,Chứng quyền MSN.6M.SSV.C.EU.Cash.26.02,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2622,HOSE,Chứng quyền MSN/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2623,HOSE,Chứng quyền MSN/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2624,HOSE,Chứng quyền MSN/LPBS/Call/EU/Cash/9M/37,,,,LPBS,21000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2625,HOSE,Chứng quyền MSN/LPBS/Call/EU/Cash/6M/38,,,,LPBS,19000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2626,HOSE,Chứng quyền MSN/ACBS/8M/109 Thời hạn 8 tháng,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2627,HOSE,Chứng quyền MSN/4M-1/SSI/2026-03,,,,SSI,9000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2628,HOSE,Chứng quyền MSN/5M-1/SSI/2026-02,,,,SSI,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2629,HOSE,Chứng quyền MSN/7M-1/SSI/2026-02,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2630,HOSE,Chứng quyền MSN/VIETCAP/M/Au/T/7M/A9,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2631,HOSE,Chứng quyền MSN/ACBS/7M/119,,,,ACBS,20000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2632,HOSE,Chứng quyền MSN/PINETREE/5M/26-01,,,,PINETREE,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2633,HOSE,Chứng quyền MSN/PINETREE/11M/26-03,,,,PINETREE,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2634,HOSE,Chứng quyền MSN/MSVN/7M/0326,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2635,HOSE,Chứng quyền.MSN.KIS.4M.46,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2636,HOSE,Chứng quyền.MSN.KIS.5M.47,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2637,HOSE,Chứng quyền.MSN.KIS.7M.48,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2638,HOSE,Chứng quyền.MSN.KIS.9M.49,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2639,HOSE,Chứng quyền MSN/VPBANKS/8M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2640,HOSE,Chứng quyền MSN/BSC/C/9M/EU/Cash/2025-01,,,,BSC,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2641,HOSE,Chứng quyền.MSN.VNDS.M.CA.T.8T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2642,HOSE,Chứng quyền.MSN.VNDS.M.CA.T.10T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMSN2643,HOSE,Chứng quyền MSN.6M.SSV.C.EU.Cash.26.03,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2525,HOSE,Chứng quyền.MWG.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2527,HOSE,Chứng quyền MWG/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2603,HOSE,Chứng quyền MWG/TCBS/C/EU/12M/CASH/02,,,,TCX,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2610,HOSE,Chứng quyền MWG-HSC-MET21,,,,HSC,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2611,HOSE,Chứng quyền MWG.01.PHS.C.EU.Cash.10M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2612,HOSE,Chứng quyền MWG/MSVN/10M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2616,HOSE,Chứng quyền MWG/ACBS/8M/104 Thời hạn 8 tháng,,,,ACBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2617,HOSE,Chứng quyền MWG-HSC-6M-2001,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2618,HOSE,Chứng quyền MWG-HSC-9M-2002,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2619,HOSE,Chứng quyền.MWG.VNDS.M.CA.T.6T.2026.1,,,,VNDS,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2620,HOSE,Chứng quyền.MWG.VNDS.M.CA.T.12T.2026.1,,,,VNDS,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2621,HOSE,Chứng quyền MWG/MBS/9M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2622,HOSE,Chứng quyền MWG/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2623,HOSE,Chứng quyền MWG/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2624,HOSE,Chứng quyền MWG/LPBS/Call/EU/Cash/6M/01,,,,LPBS,21500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2625,HOSE,Chứng quyền MWG/LPBS/Call/EU/Cash/9M/39,,,,LPBS,24000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2626,HOSE,Chứng quyền MWG/4M-1/SSI/2026-03,,,,SSI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2627,HOSE,Chứng quyền MWG/5M-1/SSI/2026-02,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2628,HOSE,Chứng quyền MWG/7M-1/SSI/2026-02,,,,SSI,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2629,HOSE,Chứng quyền MWG/VIETCAP/M/Au/T/7M/A11,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2630,HOSE,Chứng quyền MWG/ACBS/7M/120,,,,ACBS,28000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2631,HOSE,Chứng quyền MWG/VPBANKS/8M/2601,,,,VPX,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2632,HOSE,Chứng quyền MWG/BSC/C/9M/EU/Cash/2025-01,,,,BSC,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2633,HOSE,Chứng quyền.MWG.VNDS.M.CA.T.7T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2634,HOSE,Chứng quyền.MWG.VNDS.M.CA.T.10T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2635,HOSE,Chứng quyền MWG-HSC-8M-2101,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CMWG2636,HOSE,Chứng quyền MWG-HSC-10M-2102,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2606,HOSE,Chứng quyền SHB.01.PHS.C.EU.Cash.10M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2607,HOSE,Chứng quyền SHB.9M.SSV.C.EU.Cash.26.01,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2612,HOSE,Chứng quyền.SHB.KIS.7M.25,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2613,HOSE,Chứng quyền.SHB.VNDS.M.CA.T.6T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2614,HOSE,Chứng quyền.SHB.VNDS.M.CA.T.10T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2615,HOSE,Chứng quyền SHB/MBS/6M/26-01,,,,MBS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2616,HOSE,Chứng quyền SHB.6M.SSV.C.EU.Cash.26.02,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2617,HOSE,Chứng quyền SHB.9M.SSV.C.EU.Cash.26.02,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2618,HOSE,Chứng quyền SHB/LPBS/Call/EU/Cash/9M/17,,,,LPBS,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2619,HOSE,Chứng quyền SHB/LPBS/Call/EU/Cash/6M/20,,,,LPBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2620,HOSE,Chứng quyền SHB/ACBS/8M/110 Thời hạn 8 tháng,,,,ACBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2621,HOSE,Chứng quyền SHB/VIETCAP/M/Au/T/7M/A2,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2622,HOSE,Chứng quyền SHB/ACBS/7M/121,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2623,HOSE,Chứng quyền SHB/MSVN/7M/0126,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2624,HOSE,Chứng quyền.SHB.KIS.4M.26,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2625,HOSE,Chứng quyền.SHB.KIS.5M.27,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2626,HOSE,Chứng quyền.SHB.KIS.6M.28,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2627,HOSE,Chứng quyền.SHB.KIS.7M.29,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2628,HOSE,Chứng quyền.SHB.KIS.9M.30,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2629,HOSE,Chứng quyền.SHB.KIS.10M.31,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2630,HOSE,Chứng quyền SHB/VPBANKS/8M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2631,HOSE,Chứng quyền.SHB.VNDS.M.CA.T.8T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2632,HOSE,Chứng quyền.SHB.VNDS.M.CA.T.10T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2633,HOSE,Chứng quyền SHB.6M.SSV.C.EU.Cash.26.03,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSHB2634,HOSE,Chứng quyền SHB.9M.SSV.C.EU.Cash.26.03,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2603,HOSE,Chứng quyền SSB.02.PHS.C.EU.Cash.12M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2604,HOSE,Chứng quyền.SSB.KIS.7M.16,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2608,HOSE,Chứng quyền.SSB.KIS.4M.17,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2609,HOSE,Chứng quyền.SSB.KIS.5M.18,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2610,HOSE,Chứng quyền.SSB.KIS.6M.19,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2611,HOSE,Chứng quyền.SSB.KIS.7M.20,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2612,HOSE,Chứng quyền.SSB.KIS.8M.21,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSSB2613,HOSE,Chứng quyền.SSB.KIS.9M.22,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2533,HOSE,Chứng quyền.STB.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2537,HOSE,Chứng quyền STB/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2603,HOSE,Chứng quyền STB/TCBS/C/EU/12M/CASH/02,,,,TCX,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2606,HOSE,Chứng quyền STB-HSC-MET16,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2608,HOSE,Chứng quyền STB.05.PHS.C.EU.Cash.11M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2610,HOSE,Chứng quyền STB/MSVN/10M/0226,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2611,HOSE,Chứng quyền STB/MSVN/7M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2615,HOSE,Chứng quyền.STB.KIS.7M.55,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2619,HOSE,Chứng quyền STB/ACBS/8M/105 Thời hạn 8 tháng,,,,ACBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2620,HOSE,Chứng quyền STB-HSC-6M-2001,,,,HSC,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2621,HOSE,Chứng quyền STB-HSC-9M-2002,,,,HSC,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2622,HOSE,Chứng quyền.STB.VNDS.M.CA.T.6T.2026.1,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2623,HOSE,Chứng quyền.STB.VNDS.M.CA.T.12T.2026.1,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2624,HOSE,Chứng quyền STB/MBS/6M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2625,HOSE,Chứng quyền STB.6M.SSV.C.EU.Cash.26.02,,,,SSV,2200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2626,HOSE,Chứng quyền STB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2627,HOSE,Chứng quyền STB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2628,HOSE,Chứng quyền STB/LPBS/Call/EU/Cash/9M/21,,,,LPBS,24000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2629,HOSE,Chứng quyền STB/LPBS/Call/EU/Cash/6M/23,,,,LPBS,21500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2630,HOSE,Chứng quyền STB/VIETCAP/M/Au/T/7M/A8,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2631,HOSE,Chứng quyền STB/ACBS/7M/122,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2632,HOSE,Chứng quyền STB/MSVN/7M/0326,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2633,HOSE,Chứng quyền.STB.KIS.4M.56,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2634,HOSE,Chứng quyền.STB.KIS.5M.57,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2635,HOSE,Chứng quyền.STB.KIS.6M.58,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2636,HOSE,Chứng quyền.STB.KIS.8M.59,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2637,HOSE,Chứng quyền.STB.KIS.9M.60,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2638,HOSE,Chứng quyền STB/VPBANKS/6M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2639,HOSE,Chứng quyền STB/BSC/C/9M/EU/Cash/2025-01,,,,BSC,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2640,HOSE,Chứng quyền.STB.VNDS.M.CA.T.9T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2641,HOSE,Chứng quyền STB.6M.SSV.C.EU.Cash.26.03,,,,SSV,2200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2642,HOSE,Chứng quyền STB-HSC-8M-2101,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CSTB2643,HOSE,Chứng quyền STB-HSC-10M-2102,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2521,HOSE,Chứng quyền.TCB.VND.M.CA.T.2025.3,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2523,HOSE,Chứng quyền TCB/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2606,HOSE,Chứng quyền TCB-HSC-MET16,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2607,HOSE,Chứng quyền TCB.02.PHS.C.EU.Cash.11M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2611,HOSE,Chứng quyền TCB/ACBS/8M/106 Thời hạn 8 tháng,,,,ACBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2612,HOSE,Chứng quyền TCB-HSC-6M-2001,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2613,HOSE,Chứng quyền TCB-HSC-9M-2002,,,,HSC,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2614,HOSE,Chứng quyền.TCB.VNDS.M.CA.T.10T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2615,HOSE,Chứng quyền TCB/MBS/6M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2616,HOSE,Chứng quyền TCB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2617,HOSE,Chứng quyền TCB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2618,HOSE,Chứng quyền TCB/LPBS/Call/EU/Cash/9M/26,,,,LPBS,21000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2619,HOSE,Chứng quyền TCB/LPBS/Call/EU/Cash/6M/27,,,,LPBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2620,HOSE,Chứng quyền TCB/4M-1/SSI/2026-03,,,,SSI,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2621,HOSE,Chứng quyền TCB/5M-1/SSI/2026-02,,,,SSI,9000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2622,HOSE,Chứng quyền TCB/7M-1/SSI/2026-02,,,,SSI,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2623,HOSE,Chứng quyền TCB/VIETCAP/M/Au/T/7M/A8,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2624,HOSE,Chứng quyền TCB/ACBS/7M/123,,,,ACBS,20000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2625,HOSE,Chứng quyền TCB/VPBANKS/8M/2601,,,,VPX,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2626,HOSE,Chứng quyền TCB/BSC/C/12M/EU/Cash/2025-01,,,,BSC,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2627,HOSE,Chứng quyền.TCB.VNDS.M.CA.T.8T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2628,HOSE,Chứng quyền.TCB.VNDS.M.CA.T.10T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2629,HOSE,Chứng quyền TCB-HSC-8M-2101,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTCB2630,HOSE,Chứng quyền TCB-HSC-10M-2102,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2605,HOSE,Chứng quyền TPB/ACBS/Call/EU/Cash/10M/95,,,,ACBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2606,HOSE,Chứng quyền TPB.01.PHS.C.EU.Cash.12M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2607,HOSE,Chứng quyền.TPB.KIS.7M.16,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2609,HOSE,Chứng quyền TPB/MBS/6M/26-01,,,,MBS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2610,HOSE,Chứng quyền TPB.6M.SSV.C.EU.Cash.26.02,,,,SSV,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2611,HOSE,Chứng quyền TPB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CTPB2612,HOSE,Chứng quyền TPB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2524,HOSE,Chứng quyền VHM/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2603,HOSE,Chứng quyền VHM/TCBS/C/EU/12M/CASH/02,,,,TCX,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2604,HOSE,Chứng quyền VHM/LPBS/Call/EU/Cash/12M/22,,,,LPBS,2800000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2609,HOSE,Chứng quyền VHM/ACBS/Call/EU/Cash/10M/96,,,,ACBS,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2610,HOSE,Chứng quyền VHM/MSVN/7M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2611,HOSE,Chứng quyền VHM/MSVN/10M/0226,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2614,HOSE,Chứng quyền.VHM.KIS.7M.44,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2615,HOSE,Chứng quyền VHM/MBS/9M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2616,HOSE,Chứng quyền VHM/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2617,HOSE,Chứng quyền VHM/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2618,HOSE,Chứng quyền VHM/LPBS/Call/EU/Cash/9M/40,,,,LPBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2619,HOSE,Chứng quyền VHM/LPBS/Call/EU/Cash/6M/41,,,,LPBS,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2620,HOSE,Chứng quyền VHM/ACBS/8M/112 Thời hạn 8 tháng,,,,ACBS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2621,HOSE,Chứng quyền VHM/5M-1/SSI/2026-02,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2622,HOSE,Chứng quyền VHM/7M-1/SSI/2026-02,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2623,HOSE,Chứng quyền.VHM.KIS.4M.45,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2624,HOSE,Chứng quyền.VHM.KIS.5M.46,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2625,HOSE,Chứng quyền.VHM.KIS.7M.47,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2626,HOSE,Chứng quyền.VHM.KIS.8M.48,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2627,HOSE,Chứng quyền.VHM.KIS.9M.49,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2628,HOSE,Chứng quyền.VHM.KIS.10M.50,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVHM2629,HOSE,Chứng quyền VHM-HSC-8M-2101,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2513,HOSE,Chứng quyền.VIB.VND.M.CA.T.2025.2,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2601,HOSE,Chứng quyền VIB/LPBS/Call/EU/Cash/12M/10,,,,LPBS,3200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2604,HOSE,Chứng quyền VIB/ACBS/Call/EU/Cash/10M/97,,,,ACBS,20000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2605,HOSE,Chứng quyền VIB.01.PHS.C.EU.Cash.10M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2606,HOSE,Chứng quyền VIB/MBS/6M/26-01,,,,MBS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2607,HOSE,Chứng quyền VIB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2608,HOSE,Chứng quyền VIB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2609,HOSE,Chứng quyền VIB/LPBS/Call/EU/Cash/9M/30,,,,LPBS,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2610,HOSE,Chứng quyền VIB/LPBS/Call/EU/Cash/6M/47,,,,LPBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2611,HOSE,Chứng quyền VIB/ACBS/8M/113 Thời hạn 8 tháng,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2612,HOSE,Chứng quyền VIB/ACBS/7M/125,,,,ACBS,20000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2613,HOSE,Chứng quyền VIB/VPBANKS/8M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2614,HOSE,Chứng quyền VIB/BSC/C/12M/EU/Cash/2025-01,,,,BSC,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2615,HOSE,Chứng quyền.VIB.VNDS.M.CA.T.5T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2616,HOSE,Chứng quyền.VIB.VNDS.M.CA.T.7T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2617,HOSE,Chứng quyền.VIB.VNDS.M.CA.T.9T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIB2618,HOSE,Chứng quyền.VIB.VNDS.M.CA.T.11T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2516,HOSE,Chứng quyền VIC/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2603,HOSE,Chứng quyền.VIC.KIS.7M.46,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2604,HOSE,Chứng quyền.VIC.KIS.8M.47,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2607,HOSE,Chứng quyền VIC/MBS/9M/26-01,,,,MBS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2608,HOSE,Chứng quyền VIC/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2609,HOSE,Chứng quyền VIC/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2610,HOSE,Chứng quyền VIC/LPBS/Call/EU/Cash/9M/42,,,,LPBS,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2611,HOSE,Chứng quyền VIC/LPBS/Call/EU/Cash/6M/43,,,,LPBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2612,HOSE,Chứng quyền VIC/4M-1/SSI/2026-03,,,,SSI,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2613,HOSE,Chứng quyền VIC/5M-1/SSI/2026-02,,,,SSI,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2614,HOSE,Chứng quyền VIC/7M-1/SSI/2026-02,,,,SSI,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2615,HOSE,Chứng quyền.VIC.KIS.5M.48,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2616,HOSE,Chứng quyền.VIC.KIS.6M.49,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2617,HOSE,Chứng quyền.VIC.KIS.7M.50,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2618,HOSE,Chứng quyền.VIC.KIS.8M.51,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2619,HOSE,Chứng quyền.VIC.KIS.9M.52,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVIC2620,HOSE,Chứng quyền.VIC.KIS.10M.53,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVJC2603,HOSE,Chứng quyền.VJC.KIS.7M.27,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVJC2605,HOSE,Chứng quyền VJC/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVJC2606,HOSE,Chứng quyền VJC/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVJC2607,HOSE,Chứng quyền.VJC.KIS.4M.28,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVJC2608,HOSE,Chứng quyền.VJC.KIS.6M.29,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVJC2609,HOSE,Chứng quyền.VJC.KIS.8M.30,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2523,HOSE,Chứng quyền.VNM.VND.M.CA.T.2025.2,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2601,HOSE,Chứng quyền VNM/LPBS/Call/EU/Cash/12M-24,,,,LPBS,3200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2603,HOSE,Chứng quyền VNM-HSC-MET13,,,,HSC,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2605,HOSE,Chứng quyền VNM/ACBS/Call/EU/Cash/10M/98,,,,ACBS,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2606,HOSE,Chứng quyền VNM.02.PHS.C.EU.Cash.11M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2613,HOSE,Chứng quyền VNM-HSC-6M-2001,,,,HSC,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2614,HOSE,Chứng quyền VNM-HSC-9M-2002,,,,HSC,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2615,HOSE,Chứng quyền.VNM.VNDS.M.CA.T.10T.2026.1,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2616,HOSE,Chứng quyền VNM.6M.SSV.C.EU.Cash.26.02,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2617,HOSE,Chứng quyền VNM/LPBS/Call/EU/Cash/6M/03,,,,LPBS,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2618,HOSE,Chứng quyền VNM/LPBS/Call/EU/Cash/9M/44,,,,LPBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2619,HOSE,Chứng quyền VNM/ACBS/8M/114 Thời hạn 8 tháng,,,,ACBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2620,HOSE,Chứng quyền VNM/4M-1/SSI/2026-03,,,,SSI,13000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2621,HOSE,Chứng quyền VNM/5M-1/SSI/2026-02,,,,SSI,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2622,HOSE,Chứng quyền VNM/7M-1/SSI/2026-02,,,,SSI,9000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2623,HOSE,Chứng quyền VNM/VIETCAP/M/Au/T/7M/A7,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2624,HOSE,Chứng quyền VNM/ACBS/7M/126,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2625,HOSE,Chứng quyền VNM/PINETREE/7M/26-02,,,,PINETREE,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2626,HOSE,Chứng quyền VNM/PINETREE/10M/26-03,,,,PINETREE,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2627,HOSE,Chứng quyền VNM/MSVN/7M/0126,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2628,HOSE,Chứng quyền VNM/MSVN/10M/0226,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2629,HOSE,Chứng quyền.VNM.KIS.4M.41,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2630,HOSE,Chứng quyền.VNM.KIS.6M.42,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2631,HOSE,Chứng quyền.VNM.KIS.8M.43,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2632,HOSE,Chứng quyền.VNM.KIS.10M.44,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2633,HOSE,Chứng quyền VNM/VPBANKS/6M/2601,,,,VPX,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2634,HOSE,Chứng quyền VNM/BSC/C/9M/EU/Cash/2025-01,,,,BSC,2500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2635,HOSE,Chứng quyền.VNM.VNDS.M.CA.T.7T.2026.2,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2636,HOSE,Chứng quyền.VNM.VNDS.M.CA.T.9T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2637,HOSE,Chứng quyền VNM.6M.SSV.C.EU.Cash.26.03,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVNM2638,HOSE,Chứng quyền VNM-HSC-10M-2101,,,,HSC,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2528,HOSE,Chứng quyền.VPB.VND.M.CA.T.2025.2,,,,VND,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2532,HOSE,Chứng quyền VPB/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2603,HOSE,Chứng quyền VPB/TCBS/C/EU/12M/CASH/02,,,,TCX,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2608,HOSE,Chứng quyền VPB/ACBS/Call/EU/Cash/10M/99,,,,ACBS,15000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2609,HOSE,Chứng quyền VPB.02.PHS.C.EU.Cash.11M,,,,PHS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2611,HOSE,Chứng quyền VPB/MSVN/10M/0126,,,,MSVN,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2614,HOSE,Chứng quyền.VPB.KIS.7M.26,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2615,HOSE,Chứng quyền VPB/ACBS/8M/107 Thời hạn 8 tháng,,,,ACBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2616,HOSE,Chứng quyền VPB-HSC-6M-2001,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2617,HOSE,Chứng quyền VPB-HSC-9M-2002,,,,HSC,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2618,HOSE,Chứng quyền.VPB.VNDS.M.CA.T.10T.2026.1,,,,VNDS,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2619,HOSE,Chứng quyền VPB/MBS/6M/26-01,,,,MBS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2620,HOSE,Chứng quyền VPB.6M.SSV.C.EU.Cash.26.02,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2621,HOSE,Chứng quyền VPB.9M.SSV.C.EU.Cash.26.02,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2622,HOSE,Chứng quyền VPB/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2623,HOSE,Chứng quyền VPB/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2624,HOSE,Chứng quyền VPB/LPBS/Call/EU/Cash/9M/31,,,,LPBS,21000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2625,HOSE,Chứng quyền VPB/LPBS/Call/EU/Cash/6M/32,,,,LPBS,18000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2626,HOSE,Chứng quyền VPB/4M-1/SSI/2026-03,,,,SSI,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2627,HOSE,Chứng quyền VPB/5M-1/SSI/2026-02,,,,SSI,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2628,HOSE,Chứng quyền VPB/7M-1/SSI/2026-02,,,,SSI,9000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2629,HOSE,Chứng quyền VPB/VIETCAP/M/Au/T/7M/A9,,,,VIETCAP,6600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2630,HOSE,Chứng quyền VPB/ACBS/7M/127,,,,ACBS,20000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2631,HOSE,Chứng quyền VPB/PINETREE/5M/26-01,,,,PINETREE,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2632,HOSE,Chứng quyền VPB/PINETREE/8M/26-02,,,,PINETREE,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2633,HOSE,Chứng quyền VPB/MSVN/7M/0226,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2634,HOSE,Chứng quyền VPB/MSVN/10M/0326,,,,MSVN,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2635,HOSE,Chứng quyền.VPB.KIS.4M.27,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2636,HOSE,Chứng quyền.VPB.KIS.5M.28,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2637,HOSE,Chứng quyền.VPB.KIS.7M.29,,,,KIS,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2638,HOSE,Chứng quyền VPB/BSC/C/9M/EU/Cash/2025-01,,,,BSC,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2639,HOSE,Chứng quyền.VPB.VNDS.M.CA.T.5T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2640,HOSE,Chứng quyền.VPB.VNDS.M.CA.T.8T.2026.2,,,,VNDS,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2641,HOSE,Chứng quyền.VPB.VNDS.M.CA.T.9T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2642,HOSE,Chứng quyền.VPB.VNDS.M.CA.T.10T.2026.2,,,,VNDS,8000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2643,HOSE,Chứng quyền.VPB.VNDS.M.CA.T.11T.2026.2,,,,VNDS,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2644,HOSE,Chứng quyền VPB.6M.SSV.C.EU.Cash.26.03,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2645,HOSE,Chứng quyền VPB.9M.SSV.C.EU.Cash.26.03,,,,SSV,3500000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2646,HOSE,Chứng quyền VPB-HSC-8M-2101,,,,HSC,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVPB2647,HOSE,Chứng quyền VPB-HSC-10M-2102,,,,HSC,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2526,HOSE,Chứng quyền VRE/15M/KAFI/C/EU/CASH/2502,,,,KAFI,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2603,HOSE,Chứng quyền VRE/ACBS/Call/EU/Cash/10M/100,,,,ACBS,16000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2604,HOSE,Chứng quyền.VRE.KIS.7M.47,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2606,HOSE,Chứng quyền VRE/12M/KAFI/C/EU/CASH/2601,,,,KAFI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2607,HOSE,Chứng quyền VRE/12M/KAFI/C/EU/CASH/2602,,,,KAFI,2000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2608,HOSE,Chứng quyền VRE/LPBS/Call/EU/Cash/9M/45,,,,LPBS,12000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2609,HOSE,Chứng quyền VRE/LPBS/Call/EU/Cash/6M/46,,,,LPBS,11000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2610,HOSE,Chứng quyền VRE/ACBS/8M/115 Thời hạn 8 tháng,,,,ACBS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2611,HOSE,Chứng quyền VRE/4M-1/SSI/2026-03,,,,SSI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2612,HOSE,Chứng quyền VRE/5M-1/SSI/2026-02,,,,SSI,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2613,HOSE,Chứng quyền VRE/7M-1/SSI/2026-02,,,,SSI,7000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2614,HOSE,Chứng quyền VRE/MSVN/7M/0126,,,,MSVN,6000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2615,HOSE,Chứng quyền.VRE.KIS.4M.49,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2616,HOSE,Chứng quyền.VRE.KIS.6M.50,,,,KIS,4000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2617,HOSE,Chứng quyền.VRE.KIS.8M.51,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2618,HOSE,Chứng quyền.VRE.KIS.9M.52,,,,KIS,3000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+CVRE2619,HOSE,Chứng quyền VRE/VPBANKS/6M/2601,,,,VPX,10000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+D2D,HOSE,Công ty Cổ phần Phát triển Đô thị Công nghiệp số 2,Industrial Urban Development Joint - Stock Company No.2,8633,Bất động sản,,30304758.0,0,0,ssi,2026-11-27T15:07:34+07:00
+DC4,HOSE,Công ty Cổ phần Dicera Holdings,Dicera Holdings Joint Stock Company,2357,Xây dựng,,110028467.0,0,0,ssi,2026-11-27T15:07:34+07:00
+E1VFVN30,HOSE,Quỹ ETF DCVFMVN30,DCVFMVN30 ETF,8985,Quỹ đầu tư,,175000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUCTVGF4,HOSE,Quỹ Đầu tư Tăng trưởng Thiên Việt 4,Thien Viet Growth Fund 4,8985,Quỹ đầu tư,,20060000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUCTVGF5,HOSE,Quỹ Đầu tư Tăng trưởng Thiên Việt 5,Thien Viet Growth Fund 5,8985,Quỹ đầu tư,,17280000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUCVREIT,HOSE,Quỹ Đầu tư Bất động sản Techcom Việt Nam,Techcom Vietnam REIT Fund,8985,Quỹ đầu tư,,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEABVND,HOSE,Quỹ ETF ABFVN DIAMOND,ETF ABFVN DIAMOND FUND,8985,Quỹ đầu tư,,3600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEBFVND,HOSE,Quỹ ETF BVFVN DIAMOND,BVFVN DIAMOND ETF,8985,Quỹ đầu tư,,3700000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEDCMID,HOSE,Quỹ ETF DCVFMVNMIDCAP,ETF DCVFMVNMIDCAP,8985,Quỹ đầu tư,,23900000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEFCV50,HOSE,Quỹ ETF FPT CAPITAL VNX50,ETF FPT CAPITAL VNX50,8985,Quỹ đầu tư,,4300000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEIP100,HOSE,Quỹ ETF IPA PARTNER VN100,IPA PARTNER VN100 ETF,8985,Quỹ đầu tư,,5000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEKIV30,HOSE,Quỹ ETF KIM GROWTH VN30,KIM GROWTH VN30 ETF,8985,Quỹ đầu tư,,168900000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEKIVFS,HOSE,Quỹ ETF KIM GROWTH VNFINSELECT,KIM GROWTH VNFINSELECT ETF,8985,Quỹ đầu tư,,9900000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEKIVND,HOSE,Quỹ ETF KIM GROWTH VN DIAMOND,KIM GROWTH VN DIAMOND ETF,8985,Quỹ đầu tư,,5900000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEMAV30,HOSE,Quỹ ETF MAFM VN30,MAFM VN30 ETF,8985,Quỹ đầu tư,,20800000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEMAVND,HOSE,Quỹ ETF MAFM VNDIAMOND,MAFM VNDIAMOND ETF,8985,Quỹ đầu tư,,12200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEMITEC,HOSE,Quỹ ETF VINACAPITAL VNMITECH,VINACAPITAL VNMITECH ETF,8985,Quỹ đầu tư,,7300000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEPHVNS,HOSE,Quỹ ETF PHFM VNSHINE,PHFM VNSHINE ETF,8985,Quỹ đầu tư,,28400000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUESSV30,HOSE,Quỹ ETF SSIAM VN30,SSIAM VN30 ETF,8985,Quỹ đầu tư,,10700000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUESSV50,HOSE,Quỹ ETF SSIAM VNX50,SSIAM VNX50 ETF,8985,Quỹ đầu tư,,9200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUESSVFL,HOSE,Quỹ ETF SSIAM VNFIN LEAD,SSIAM VNFIN LEAD ETF,8985,Quỹ đầu tư,,23300000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUETCC50,HOSE,Quỹ ETF TECHCOM CAPITAL VNX50,ETF Fund TECHCOM CAPITAL VNX50,8985,Quỹ đầu tư,,6700000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUETPVND,HOSE,Quỹ ETF VFCVN DIAMOND,ETF VFCVN DIAMOND Fund,8985,Quỹ đầu tư,,5600000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEVCDIV,HOSE,Quỹ ETF VCAM GROWTH VNDIVIDEND,VCAM GROWTH VNDIVIDEND ETF,8985,Quỹ đầu tư,,7100000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEVFVND,HOSE,Quỹ ETF DCVFMVN DIAMOND,DCVFMVN DIAMOND ETF,8985,Quỹ đầu tư,,323400000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEVN100,HOSE,Quỹ ETF VINACAPITAL VN100,VINACAPITAL VN100 ETF,8985,Quỹ đầu tư,,28200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+FUEVN50G,HOSE,Quỹ ETF VinaCapital VN50 Growth,VinaCapital VN50 Growth ETF,8985,Quỹ đầu tư,,9800000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+HT1,HOSE,Công ty Cổ phần Xi măng VICEM Hà Tiên,VICEM Ha Tien Cement Joint Stock Company,2353,Vật liệu xây dựng & Nội thất,,381589911.0,0,0,ssi,2026-11-27T15:07:34+07:00
+HU1,HOSE,Công ty Cổ phần Đầu tư và Xây dựng HUD1,HUD1 Investment And Construction Joint Stock Company,2357,Xây dựng,,25000000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+L10,HOSE,Công ty Cổ phần Lilama 10,Lilama 10 Joint Stock Company,2757,Máy công nghiệp,,9890000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+LM8,HOSE,Công ty Cổ phần Lilama 18,Lilama 18 Joint Stock Company,2357,Xây dựng,,9388682.0,0,0,ssi,2026-11-27T15:07:34+07:00
+NO1,HOSE,Công ty Cổ phần Tập đoàn 911,911 Group Joint Stock Company,2757,Máy công nghiệp,,24599798.0,0,0,ssi,2026-11-27T15:07:34+07:00
+NT2,HOSE,Công ty Cổ phần Điện lực Dầu khí Nhơn Trạch 2,PetroVietnam Power Nhon Trach 2 Joint Stock Company,7535,Sản xuất & Phân phối Điện,,287876029.0,0,0,ssi,2026-11-27T15:07:34+07:00
+PAC,HOSE,Công ty Cổ phần Pin Ắc quy Miền Nam,Dry Cell and Storage Battery JointStock Company,2733,Hàng điện & điện tử,,76677626.0,0,0,ssi,2026-11-27T15:07:34+07:00
+PC1,HOSE,Công ty Cổ phần Tập đoàn PC1,PC1 Group Joint Stock Company,2357,Xây dựng,,411285343.0,0,0,ssi,2026-11-27T15:07:34+07:00
+QNP,HOSE,Công ty Cổ phần Cảng Quy Nhơn,Quy Nhon Port Joint Stock Company,2777,"Kho bãi, hậu cần và bảo dưỡng",,40409950.0,0,0,ssi,2026-11-27T15:07:34+07:00
+S4A,HOSE,Công ty Cổ phần Thủy điện Sê San 4A,SeSan 4A HydroElectric Joint Stock Company,7535,Sản xuất & Phân phối Điện,,42200000.0,0,0,ssi,2026-11-27T15:07:34+07:00
+SC5,HOSE,Công ty Cổ phần Xây dựng số 5,Construction Joint Stock Company No 5,2357,Xây dựng,,14984550.0,0,0,ssi,2026-11-27T15:07:34+07:00
+ST8,HOSE,Công ty Cổ phần Tập đoàn ST8,ST8 Holdings Joint Stock Company,9574,Thiết bị văn phòng,,25720902.0,0,0,ssi,2026-11-27T15:07:34+07:00
+TN1,HOSE,Công ty Cổ phần Rox Key Holdings,Rox Key Holdings Joint Stock Company,8633,Bất động sản,,66104928.0,0,0,ssi,2026-11-27T15:07:34+07:00
+TV2,HOSE,Công ty Cổ phần Tư vấn Xây dựng Điện 2,Power Engineering Consulting Joint Stock Company 2,2791,Tư vấn & Hỗ trợ KD,,67526165.0,0,0,ssi,2026-11-27T15:07:34+07:00
+VN100,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VN30,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VN50 GROWTH,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNALLSHARE,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNCOND,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNCONS,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNDIAMOND,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNDIVIDEND,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNENE,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNFIN,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNFINLEAD,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNFINSELECT,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNHEAL,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNIND,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNINDEX,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNIT,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNMAT,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNMIDCAP,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNMITECH,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNPRIVGRO,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNREAL,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNSHINE,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNSI,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNSMALLCAP,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNUTI,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNX50,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00
+VNXALLSHARE,HOSE,,,,,,,0,0,ssi,2026-11-27T15:07:34+07:00

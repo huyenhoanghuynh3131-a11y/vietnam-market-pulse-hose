@@ -1,0 +1,201 @@
+{
+  "project_name": "Nhịp thị trường Việt Nam (Toàn sàn HOSE)",
+  "student_name": "Huỳnh Hoàng Huyên",
+  "student_id": "K224141664",
+  "course_code": "261BFF401101",
+  "exported_at_vn": "2026-11-27T15:34:13+07:00",
+  "timezone": "Asia/Ho_Chi_Minh",
+  "data_sources": [
+    "ssi"
+  ],
+  "baseline_window": {
+    "start_date": "2023-11-01",
+    "end_date": "2026-11-01"
+  },
+  "live_start_date": "2026-11-02",
+  "database_totals": {
+    "securities_master": {
+      "rows": 947,
+      "common_stocks": 395,
+      "core_30_stocks": 30,
+      "last_updated_vn": "2026-11-27T15:07:34+07:00"
+    },
+    "index_daily": {
+      "rows": 756,
+      "sessions": 756,
+      "min_date": "2023-11-01",
+      "max_date": "2026-11-26",
+      "rows_with_breadth": 756
+    },
+    "stock_daily": {
+      "rows": 30132,
+      "distinct_symbols": 391,
+      "sessions": 765,
+      "min_date": "2023-11-01",
+      "max_date": "2026-11-27"
+    },
+    "foreign_flow_daily": {
+      "rows": 29840,
+      "distinct_symbols": 391,
+      "sessions": 765,
+      "min_date": "2023-11-01",
+      "max_date": "2026-11-27"
+    },
+    "intraday_stream_events": {
+      "rows": 8,
+      "sessions": 1,
+      "min_date": "2026-11-27",
+      "max_date": "2026-11-27",
+      "min_timestamp_vn": "2026-11-27T15:05:00+07:00",
+      "max_timestamp_vn": "2026-11-27T15:07:00+07:00",
+      "by_event_type": {
+        "foreign_room": 7,
+        "index_summary": 1
+      }
+    },
+    "ingestion_runs": {
+      "rows": 8
+    }
+  },
+  "exported_files": {
+    "securities_master": {
+      "filename": "securities_master_sample.csv",
+      "rows": 947,
+      "columns": [
+        "symbol",
+        "exchange",
+        "stock_name",
+        "stock_en_name",
+        "icb_code",
+        "icb_name",
+        "cw_underlying",
+        "listed_share",
+        "is_common_stock",
+        "is_core_30",
+        "data_source",
+        "updated_at_vn"
+      ],
+      "min_date": null,
+      "max_date": null
+    },
+    "index_daily": {
+      "filename": "index_daily_sample.csv",
+      "rows": 756,
+      "columns": [
+        "timestamp_vn",
+        "trading_date",
+        "session_status",
+        "data_source",
+        "index_code",
+        "index_value",
+        "index_open",
+        "index_high",
+        "index_low",
+        "index_ref",
+        "index_change_pct",
+        "advancers_count",
+        "decliners_count",
+        "unchanged_count",
+        "ceiling_count",
+        "floor_count",
+        "total_matched_vol",
+        "total_matched_val",
+        "total_putthrough_val"
+      ],
+      "min_date": "2023-11-01",
+      "max_date": "2026-11-26"
+    },
+    "stock_daily": {
+      "filename": "stock_daily_sample.csv",
+      "rows": 3000,
+      "columns": [
+        "timestamp_vn",
+        "trading_date",
+        "session_status",
+        "data_source",
+        "symbol",
+        "exchange",
+        "ref_price",
+        "ceiling_price",
+        "floor_price",
+        "open_price",
+        "high_price",
+        "low_price",
+        "close_price",
+        "matched_vol",
+        "matched_val",
+        "best_bid_price_1",
+        "best_bid_vol_1",
+        "best_ask_price_1",
+        "best_ask_vol_1"
+      ],
+      "min_date": "2026-11-16",
+      "max_date": "2026-11-27"
+    },
+    "foreign_flow_daily": {
+      "filename": "foreign_flow_daily_sample.csv",
+      "rows": 3000,
+      "columns": [
+        "timestamp_vn",
+        "trading_date",
+        "session_status",
+        "data_source",
+        "symbol",
+        "foreign_buy_vol",
+        "foreign_sell_vol",
+        "foreign_net_vol",
+        "foreign_buy_val",
+        "foreign_sell_val",
+        "foreign_net_val",
+        "foreign_room_remain",
+        "inflow_advancers_val",
+        "outflow_decliners_val"
+      ],
+      "min_date": "2026-11-16",
+      "max_date": "2026-11-27"
+    },
+    "intraday_stream_events": {
+      "filename": "intraday_stream_sample.csv",
+      "rows": 8,
+      "columns": [
+        "id",
+        "received_at_vn",
+        "timestamp_vn",
+        "trading_date",
+        "session_status",
+        "data_source",
+        "topic",
+        "event_type",
+        "symbol_or_index",
+        "index_value",
+        "index_change_pct",
+        "advancers_count",
+        "decliners_count",
+        "unchanged_count",
+        "ceiling_count",
+        "floor_count",
+        "total_matched_vol",
+        "total_matched_val",
+        "total_putthrough_val",
+        "close_price",
+        "matched_vol",
+        "matched_val",
+        "best_bid_price_1",
+        "best_bid_vol_1",
+        "best_ask_price_1",
+        "best_ask_vol_1",
+        "foreign_buy_vol",
+        "foreign_sell_vol",
+        "foreign_net_vol",
+        "foreign_buy_val",
+        "foreign_sell_val",
+        "foreign_net_val",
+        "foreign_room_remain",
+        "payload_hash"
+      ],
+      "min_date": "2026-11-27",
+      "max_date": "2026-11-27"
+    }
+  },
+  "academic_and_security_notice": "Dữ liệu thị trường công khai chế độ chỉ đọc (Read-Only), đã làm sạch và chuẩn hóa theo múi giờ Asia/Ho_Chi_Minh (UTC+7). Tệp tuyệt đối không chứa khóa API, token hay IP. Phục vụ mục đích phân tích học thuật, không phải khuyến nghị đầu tư."
+}

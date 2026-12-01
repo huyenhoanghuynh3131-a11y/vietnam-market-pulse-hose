@@ -1,0 +1,23 @@
+# ==============================================================================
+# Đồ án: Nhịp thị trường Việt Nam (Toàn sàn HOSE)
+# Sinh viên: Huỳnh Hoàng Huyên | MSSV: K224141664 | Lớp HP: 261BFF401101
+# Yêu cầu môi trường: Python 3.10+
+# ==============================================================================
+
+# --- Tầng Thu thập dữ liệu & Kết nối API ---
+ssi-fc-data>=2.2.0
+requests>=2.31.0,<3.0.0
+websocket-client>=1.7.0,<2.0.0
+python-dotenv>=1.0.1,<2.0.0
+
+# --- Tầng Xử lý dữ liệu & Tính toán tài chính ---
+pandas>=2.1.0,<3.0.0
+numpy>=1.26.0,<3.0.0
+tzdata>=2024.1
+
+# --- Tầng Giao diện & Trực quan hóa ---
+streamlit>=1.35.0,<2.0.0
+plotly>=5.20.0,<6.0.0
+
+# --- Kiểm thử tự động ---
+pytest>=8.0.0,<9.0.0
